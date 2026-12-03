@@ -137,8 +137,8 @@ export default function Page() {
                     <p className={p}>
                         Si pides la evaluación gratuita en el formulario del sitio, guardamos tu nombre, tu número de
                         WhatsApp, la comuna, el motivo de la consulta y tus respuestas sobre orden médica, plazo y
-                        reembolso. Los usamos solo para escribirte por WhatsApp y coordinar la evaluación, y quedan en una
-                        planilla privada de KINEUM.
+                        reembolso. Los usamos solo para escribirte por WhatsApp y coordinar la evaluación, y quedan en un
+                        registro privado de KINEUM.
                     </p>
 
                     <h2 className={h2}>Cuánto tiempo los guardamos</h2>

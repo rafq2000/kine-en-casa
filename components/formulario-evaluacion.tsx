@@ -131,8 +131,9 @@ export function FormularioEvaluacion() {
             window.fbq?.("track", "Lead", { content_name: "evaluacion-gratuita" })
         } catch {}
 
-        if (!res.guardado && !res.whatsapp) {
-            window.location.href = abrir // servidor sin configurar o caído: el lead no se pierde
+        if (!res.whatsapp) {
+            // Sin WhatsApp automático: la persona nos escribe ella (ya quedó registrada en /leads si guardado=true)
+            window.location.href = abrir
             return
         }
         setEstado("")

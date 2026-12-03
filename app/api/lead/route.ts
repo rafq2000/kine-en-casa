@@ -1,30 +1,14 @@
 import { validarLead, type Lead } from "@/lib/lead"
+import { guardarLead } from "@/lib/leads-store"
 
 // Recibe el formulario de /evaluacion-gratuita:
-//   1. lo guarda como fila en la planilla de Google (Apps Script, ver scripts/leads-sheet.gs)
+//   1. lo guarda en Vercel Blob (almacén privado kineum-leads); se ve y se gestiona en /leads
 //   2. manda un WhatsApp automático al lead desde el número de KINEUM (YCloud, plantilla aprobada por Meta)
 // Variables en Vercel (sin ellas ese paso se salta y el formulario abre WhatsApp como antes, sin perder el lead):
-//   LEADS_SHEET_URL, LEADS_SHEET_SECRET          → planilla
+//   BLOB_READ_WRITE_TOKEN                        → registro
 //   YCLOUD_API_KEY, KINEUM_WSP_FROM, KINEUM_WSP_PLANTILLA → WhatsApp (+56999679593 conectado a YCloud)
 
 export const runtime = "nodejs"
-
-async function guardar(l: Lead, fecha: string): Promise<boolean> {
-    const url = process.env.LEADS_SHEET_URL
-    if (!url) return false
-    try {
-        const r = await fetch(url, {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ secreto: process.env.LEADS_SHEET_SECRET, fecha, ...l }),
-            redirect: "follow", // Apps Script responde con un 302 a googleusercontent
-            signal: AbortSignal.timeout(8000),
-        })
-        return r.ok && (await r.text()).includes("ok")
-    } catch {
-        return false
-    }
-}
 
 async function whatsapp(l: Lead): Promise<boolean> {
     const key = process.env.YCLOUD_API_KEY
@@ -71,6 +55,6 @@ export async function POST(req: Request) {
     if (typeof lead === "string") return Response.json({ error: lead }, { status: 400 })
 
     const fecha = new Date().toLocaleString("es-CL", { timeZone: "America/Santiago" })
-    const [guardado, enviado] = await Promise.all([guardar(lead, fecha), whatsapp(lead)])
+    const [guardado, enviado] = await Promise.all([guardarLead(lead, fecha), whatsapp(lead)])
     return Response.json({ guardado, whatsapp: enviado })
 }

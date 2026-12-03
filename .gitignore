@@ -32,3 +32,6 @@ build_error.log
 error.log
 tsc.log
 https___kineum.cl_-Performance-on-Search-*/
+
+.env*.local
+.clave-leads.txt
