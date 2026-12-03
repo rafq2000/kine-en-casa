@@ -2,6 +2,7 @@ import { WHATSAPP } from "@/lib/contacto.mjs"
 import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
+import Script from "next/script"
 import {
     Activity,
     MapPin,
@@ -111,9 +112,14 @@ function AlFormulario({ claro = false }: { claro?: boolean }) {
     )
 }
 
+const PIXEL_META = "1418879522962928" // único píxel que permite la cuenta publicitaria 27591817 (sin portafolio)
+
 export default function EvaluacionGratuitaPage() {
     return (
         <div className="min-h-screen bg-slate-50">
+            {/* Píxel de Meta solo en esta landing de anuncios: PageView aquí y «Lead» al enviar el formulario
+                (formulario-evaluacion.tsx), para que la campaña optimice por formularios enviados y no por clics. */}
+            <Script id="meta-pixel" strategy="afterInteractive">{`!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${PIXEL_META}');fbq('track','PageView');`}</Script>
             {/* Cabecera mínima: en una landing de anuncios no hay menú que distraiga de la acción */}
             <header className="bg-slate-900 text-white">
                 <div className="container mx-auto px-4 py-4 flex items-center gap-3">

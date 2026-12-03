@@ -132,6 +132,11 @@ export default function Page() {
                         Registra datos como la página visitada, el sitio desde el que llegaste, el país o la ciudad
                         aproximados, el tipo de dispositivo y el navegador.
                     </p>
+                    <p className={p}>
+                        Solo en la página de la evaluación gratuita usamos además el píxel de Meta (Facebook e
+                        Instagram), que registra la visita y si enviaste el formulario, para medir qué anuncios funcionan
+                        y mostrarlos a personas parecidas. No le enviamos tus respuestas, tu nombre ni tu número.
+                    </p>
 
                     <h2 className={h2}>Formulario de evaluación</h2>
                     <p className={p}>
