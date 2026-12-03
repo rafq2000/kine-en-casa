@@ -130,8 +130,15 @@ export default function Page() {
                         Para saber cuántas personas visitan el sitio y qué páginas leen, usamos una medición agregada de
                         visitas (Vercel Web Analytics), que no usa cookies de terceros y no identifica a las personas.
                         Registra datos como la página visitada, el sitio desde el que llegaste, el país o la ciudad
-                        aproximados, el tipo de dispositivo y el navegador. El sitio no tiene formularios: los datos
-                        personales solo nos llegan si nos escribes o nos llamas.
+                        aproximados, el tipo de dispositivo y el navegador.
+                    </p>
+
+                    <h2 className={h2}>Formulario de evaluación</h2>
+                    <p className={p}>
+                        Si pides la evaluación gratuita en el formulario del sitio, guardamos tu nombre, tu número de
+                        WhatsApp, la comuna, el motivo de la consulta y tus respuestas sobre orden médica, plazo y
+                        reembolso. Los usamos solo para escribirte por WhatsApp y coordinar la evaluación, y quedan en una
+                        planilla privada de KINEUM.
                     </p>
 
                     <h2 className={h2}>Cuánto tiempo los guardamos</h2>
