@@ -2,14 +2,13 @@
 //
 // Instalación (una vez, con la cuenta de Google de KINEUM):
 //   1. Crea una planilla «Leads KINEUM», pon su ID en PLANILLA y pega este archivo en script.new.
-//   2. Cambia SECRETO por una clave larga al azar (la misma que LEADS_SHEET_SECRET en Vercel).
+//   2. Cambia SECRETO por una clave larga al azar; va en la URL de Vercel como ?k=SECRETO.
 //   3. Implementar → Nueva implementación → Aplicación web: «Ejecutar como: yo», «Acceso: cualquier usuario».
 //   4. En Vercel (kine-en-casa → Settings → Environment Variables):
-//        LEADS_SHEET_URL    = la URL que termina en /exec
-//        LEADS_SHEET_SECRET = el mismo SECRETO
+//        LEADS_SHEET_URL    = la URL que termina en /exec, más ?k=SECRETO
 //   5. Redeploy. Cada envío del formulario agrega una fila y te llega un correo.
 
-const PLANILLA = "1JYWn2n71dKhKEAznkuQKBhcQbij1GTdlv13hWDe3agg" // docs.google.com/spreadsheets/d/<ID>
+const PLANILLA = "12u61e3HT3h0vnZAR70VGAAiroZS1kI2c9t-M_E5456A" // docs.google.com/spreadsheets/d/<ID>
 const SECRETO = "CAMBIAR-POR-UNA-CLAVE-LARGA"
 const AVISO = Session.getEffectiveUser().getEmail() // el dueño de la planilla recibe un correo por lead
 
@@ -17,7 +16,7 @@ const COLUMNAS = ["fecha", "nombre", "telefono", "zona", "motivo", "quien", "ord
 
 function doPost(e) {
   const d = JSON.parse(e.postData.contents)
-  if (d.secreto !== SECRETO) return ContentService.createTextOutput("no")
+  if (e.parameter.k !== SECRETO) return ContentService.createTextOutput("no")
 
   const hoja = SpreadsheetApp.openById(PLANILLA).getSheets()[0]
   if (hoja.getLastRow() === 0) hoja.appendRow(COLUMNAS.concat("estado"))
