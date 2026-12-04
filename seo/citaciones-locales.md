@@ -1,5 +1,6 @@
 # Ficha de Google y citaciones locales — lo que solo puede hacer Ricardo
-n> **4-dic-2026:** ficha creada en business.google.com (cuenta personal de Ricardo), área de servicio con las 9 zonas, teléfono +56 9 4864 3947, web y chat WhatsApp. Falta: dirección para verificar (la escribe Ricardo) y verificación.
+
+> **4-dic-2026:** ficha creada en business.google.com (cuenta personal de Ricardo), área de servicio con las 9 zonas, teléfono +56 9 4864 3947, web y chat WhatsApp. Falta: dirección para verificar (la escribe Ricardo) y verificación.
 
 > **DIRECCIÓN: DECISIÓN DE RICARDO (23-nov-2026)**
 >
@@ -160,7 +161,7 @@ Reglas para todos los directorios:
 - Sitio: siempre `https://kineum.cl` (sin www) con `?utm_source={directorio}&utm_medium=referral`.
   Ejemplo: `https://kineum.cl/?utm_source=doctoralia&utm_medium=referral`.
 - Nombre exacto: "KINEUM".
-- Teléfono: +56 9 9967 9593.
+- Teléfono: +56 9 4864 3947.
 - No poner contacto@kineum.cl mientras rebote (ver T53).
 
 ### Directorios de salud (los que hoy ocupan la página 1 en las comunas)
