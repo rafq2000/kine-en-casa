@@ -6,7 +6,7 @@ import { guardarLead } from "@/lib/leads-store"
 //   2. manda un WhatsApp automático al lead desde el número de KINEUM (YCloud, plantilla aprobada por Meta)
 // Variables en Vercel (sin ellas ese paso se salta y el formulario abre WhatsApp como antes, sin perder el lead):
 //   BLOB_READ_WRITE_TOKEN                        → registro
-//   YCLOUD_API_KEY, KINEUM_WSP_FROM, KINEUM_WSP_PLANTILLA → WhatsApp (+56999679593 conectado a YCloud)
+//   YCLOUD_API_KEY, KINEUM_WSP_FROM, KINEUM_WSP_PLANTILLA → WhatsApp (+56948643947 conectado a YCloud)
 
 export const runtime = "nodejs"
 

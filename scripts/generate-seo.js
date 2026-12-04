@@ -78,7 +78,7 @@ const comunaData = {
 
 export const metadata: Metadata = {
     title: \`Kinesiólogo a Domicilio en \${comunaData.nombre} | KINEUM\`,
-    description: \`Kinesiólogo a domicilio en \${comunaData.nombre}. Kinesiología respiratoria, motora y neurológica. Agende hoy al +56 9 9967 9593.\`,
+    description: \`Kinesiólogo a domicilio en \${comunaData.nombre}. Kinesiología respiratoria, motora y neurológica. Agende hoy al +56 9 4864 3947.\`,
     keywords: [
         \`kinesiólogo a domicilio \${comunaData.nombre}\`,
         \`kinesiología a domicilio \${comunaData.nombre}\`,
@@ -145,7 +145,7 @@ const pageData = {
 
 export const metadata: Metadata = {
     title: \`${espec.nombre} a Domicilio en \${pageData.nombre} | KINEUM\`,
-    description: \`${desc} Agende hoy al +56 9 9967 9593.\`,
+    description: \`${desc} Agende hoy al +56 9 4864 3947.\`,
     keywords: [
         \`\${pageData.especialidad.toLowerCase()} a domicilio \${pageData.nombre}\`,
         \`\${pageData.especialidad.toLowerCase()} \${pageData.nombre}\`,
