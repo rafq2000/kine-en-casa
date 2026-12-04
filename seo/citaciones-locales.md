@@ -25,7 +25,7 @@ Orden de impacto: 1) ficha de Google, 2) reseñas reales, 3) directorios de salu
 | Nombre del negocio | KINEUM |
 | Teléfono | +56 9 4864 3947 (WhatsApp también; cambiado el 4-dic-2026) |
 | Sitio | https://kineum.cl (sin www; en la ficha, con la UTM de "Enlaces de la ficha") |
-| Email | contacto@kineum.cl — **no usarlo mientras rebote** (ver T53) |
+| Email | contacto@kineum.cl — recibe desde el 4-dic-2026 (reenvío gratis de Forward Email al Gmail de Ricardo, configurado en el DNS de Vercel). Solo recibe: responder desde Gmail |
 | Razón social | Kineum SpA (RUT: pendiente; el publicado era inválido, ver cambios.md › Decisiones) |
 | Dirección | La particular de Ricardo en Providencia, solo para la verificación y **oculta** (marcar que no se recibe público). No se escribe en ninguna parte |
 | Área de servicio | Las 8 comunas: Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba (solo Pedro Fontova, El Carmen y Ciudad Empresarial), Santiago Centro y Chicureo (sector de Colina, desde el 24-nov-2026; falta sumarlo a la ficha) |
@@ -162,7 +162,7 @@ Reglas para todos los directorios:
   Ejemplo: `https://kineum.cl/?utm_source=doctoralia&utm_medium=referral`.
 - Nombre exacto: "KINEUM".
 - Teléfono: +56 9 4864 3947.
-- No poner contacto@kineum.cl mientras rebote (ver T53).
+- Email: contacto@kineum.cl (reenvía al Gmail de Ricardo).
 
 ### Directorios de salud (los que hoy ocupan la página 1 en las comunas)
 
