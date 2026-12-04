@@ -32,7 +32,7 @@ const VSL_EMBED = ""
 export const metadata: Metadata = {
     title: "Evaluación Kinesiológica Gratuita a Domicilio | KINEUM",
     description:
-        "Kinesiología a domicilio para adultos mayores en el sector oriente de Santiago, Chicureo, Santiago Centro y Huechuraba. Evaluación inicial gratuita en la casa, sin compromiso.",
+        "Kinesiología a domicilio para adultos mayores, niños y pacientes neurológicos en el sector oriente de Santiago, Chicureo, Santiago Centro y Huechuraba. Evaluación inicial gratuita en la casa, sin compromiso.",
     alternates: { canonical: "https://kineum.cl/evaluacion-gratuita" },
     robots: { index: false, follow: true },
 }
@@ -143,9 +143,12 @@ export default function EvaluacionGratuitaPage() {
                                 Sector oriente de Santiago y Chicureo
                             </p>
                             <h1 className="text-4xl md:text-6xl font-serif font-bold text-slate-900 leading-tight mb-5">
-                                Kinesiología para adultos mayores,{" "}
-                                <span className="text-amber-700">sin salir de casa</span>
+                                Kinesiología sin salir de casa,{" "}
+                                <span className="text-amber-700">para niños, adultos y adultos mayores</span>
                             </h1>
+                            <p className="text-lg font-semibold text-slate-800 mb-4">
+                                Neurológica, respiratoria, traumatológica y después de una cirugía o una hospitalización.
+                            </p>
                             <p className="text-xl text-slate-700 leading-relaxed mb-6">
                                 Un kinesiólogo titulado va al domicilio con camilla y equipamiento. La primera evaluación es
                                 gratis y, antes de decidir, sabes cuántas sesiones se necesitan y cuánto cuestan.
@@ -154,6 +157,7 @@ export default function EvaluacionGratuitaPage() {
                                 {[
                                     "Para familias que coordinan la rehabilitación de un adulto mayor",
                                     "Para volver a moverse en casa después de una hospitalización o una cirugía",
+                                    "Rehabilitación neurológica (ACV, Parkinson) y respiratoria para niños y adultos",
                                     "Boleta después de cada sesión para pedir el reembolso",
                                 ].map((t) => (
                                     <li key={t} className="flex gap-2">
