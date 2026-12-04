@@ -94,7 +94,7 @@ Servicios.
 | Campo | Valor |
 |---|---|
 | Sitio web | `https://kineum.cl/?utm_source=google&utm_medium=organic&utm_campaign=ficha-google` |
-| Contacto > Chat > WhatsApp | `https://wa.me/56999679593?text=Hola%20KINEUM%2C%20los%20vi%20en%20Google%20Maps` |
+| Contacto > Chat > WhatsApp | `https://wa.me/56948643947?text=Hola%20KINEUM%2C%20los%20vi%20en%20Google%20Maps` |
 | Enlace de reserva | **Vacío.** Un chat no permite reservar de verdad, así que no cumple la pauta de Google "Direct action completion". |
 
 ### Primeras 3 publicaciones de la ficha (una por semana)

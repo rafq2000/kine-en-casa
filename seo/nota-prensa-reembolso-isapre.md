@@ -18,4 +18,4 @@ KINEUM es un servicio particular: entrega boleta de honorarios después de cada 
 
 Guía completa, isapre por isapre: https://kineum.cl/blog/reembolso-isapre-kinesiologia
 
-Contacto: KINEUM, +56 9 9967 9593 (teléfono y WhatsApp), https://kineum.cl
+Contacto: KINEUM, +56 9 4864 3947 (teléfono y WhatsApp), https://kineum.cl
