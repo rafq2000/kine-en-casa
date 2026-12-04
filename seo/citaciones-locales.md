@@ -168,7 +168,7 @@ Reglas para todos los directorios:
 
 | Sitio | Para qué sirve |
 |---|---|
-| https://www.doctoralia.cl | Perfil por kinesiólogo; el directorio de salud más fuerte de Chile |
+| https://www.doctoralia.cl | HECHO 4-dic-2026 como centro médico (cuenta contacto@kineum.cl, responsable Francisca): logo, descripción, especialización Kinesiología, servicio "Kinesiología a domicilio" sin precio, dirección en Providencia. Perfil https://www.doctoralia.cl/clinicas/kineum aún no visible (revisión). Falta perfil profesional propio de Francisca (necesita su RUT y n.º de registro en Superintendencia). No contratar plan. |
 | https://www.agendapro.com/cl | Marketplace que rankea en "kinesiología a domicilio {comuna}". **Requiere suscripción pagada.** |
 | https://cl.physiofinder.net | Directorio específico de kinesiología |
 | https://2x3.cl | HECHO 4-dic-2026: perfil https://www.2x3.cl/profesional/kineum (cuenta contacto@kineum.cl, a nombre de Francisca; foto, presentación, horario, solo a domicilio, sin precios, dirección oculta). No comprar saldo. Pedir opiniones: https://www.2x3.cl/review/write/kineum |
