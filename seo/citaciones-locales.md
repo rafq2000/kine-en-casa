@@ -179,8 +179,16 @@ Providencia, Vitacura y Lo Barnechea tienen convenios parecidos. Implica ofrecer
 
 ### Directorios generales (rápidos, valen por la coherencia de datos)
 
-https://www.citiservi.cl · https://www.hotfrog.cl · https://firmania.cl ·
-https://www.cylex.cl · https://www.opendi.cl
+Todos con cuenta contacto@kineum.cl a nombre de Francisca, sin precios y sin dirección
+visible (solo "Providencia"). Plan gratis siempre: no contratar premium.
+
+| Sitio | Estado |
+|---|---|
+| https://www.hotfrog.cl | HECHO 4-dic-2026, verificado y público: https://www.hotfrog.cl/company/AaJB6rmTc7iw31Q7DU0Qww (categoría Fisioterapeutas, descripción, horario L-V 8-20 y sáb 8-12, 10 etiquetas). |
+| https://www.cylex.cl | HECHO 4-dic-2026, empresa n.º 11363326. Categoría Kinesiólogo, 12 palabras clave, 9 zonas, descripciones, horario. Revisión manual 2-3 semanas. |
+| https://firmania.cl | No tiene alta propia: toma los datos de Cylex. Revisar en enero que aparezca. |
+| https://www.citiservi.cl | Formulario enviado 4-dic-2026 (8 categorías de kinesiología, RUT vacío), pero no llegó ningún correo suyo a contacto@kineum.cl. Revisar si quedó publicado; si no, repetir. Cobra por solicitud solo si se fija presupuesto: no activarlo. |
+| https://www.opendi.cl | Pendiente (términos + verificación de seguridad de Ricardo). |
 
 ## 4. Redes propias
 
