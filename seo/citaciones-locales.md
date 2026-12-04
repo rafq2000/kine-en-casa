@@ -171,7 +171,7 @@ Reglas para todos los directorios:
 | https://www.doctoralia.cl | Perfil por kinesiólogo; el directorio de salud más fuerte de Chile |
 | https://www.agendapro.com/cl | Marketplace que rankea en "kinesiología a domicilio {comuna}". **Requiere suscripción pagada.** |
 | https://cl.physiofinder.net | Directorio específico de kinesiología |
-| https://2x3.cl | Aparece en las búsquedas de kinesiología a domicilio por comuna |
+| https://2x3.cl | HECHO 4-dic-2026: perfil https://www.2x3.cl/profesional/kineum (cuenta contacto@kineum.cl, a nombre de Francisca; foto, presentación, horario, solo a domicilio, sin precios, dirección oculta). No comprar saldo. Pedir opiniones: https://www.2x3.cl/review/write/kineum |
 
 Opción a evaluar: el convenio **Tarjeta Vecino** de Las Condes. La página municipal de un
 competidor sale 3.ª en "kinesiólogo a domicilio las condes" (23-nov). Falta averiguar si
