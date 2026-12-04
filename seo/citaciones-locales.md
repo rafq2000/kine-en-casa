@@ -1,6 +1,6 @@
 # Ficha de Google y citaciones locales — lo que solo puede hacer Ricardo
 
-> **4-dic-2026:** ficha creada en business.google.com (cuenta personal de Ricardo), área de servicio con las 9 zonas, teléfono +56 9 4864 3947, web y chat WhatsApp. Falta: dirección para verificar (la escribe Ricardo) y verificación.
+> **4-dic-2026:** ficha creada en business.google.com (cuenta personal de Ricardo), área de servicio con las 9 zonas, teléfono +56 9 4864 3947, web y chat WhatsApp. Descripción y horario cargados; dirección de verificación ingresada (oculta). Falta: el video de verificación (Ricardo).
 
 > **DIRECCIÓN: DECISIÓN DE RICARDO (23-nov-2026)**
 >
@@ -31,7 +31,7 @@ Orden de impacto: 1) ficha de Google, 2) reseñas reales, 3) directorios de salu
 | Área de servicio | Las 8 comunas: Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba (solo Pedro Fontova, El Carmen y Ciudad Empresarial), Santiago Centro y Chicureo (sector de Colina, desde el 24-nov-2026; falta sumarlo a la ficha) |
 | Categoría principal | Kinesiólogo |
 | Categorías secundarias | Kinesioterapista · Servicio de asistencia sanitaria domiciliaria |
-| Horario | Lunes a viernes 08:00–20:00 (igual a `lib/negocio.ts`) |
+| Horario | Lunes a viernes 08:00–20:00 · Sábado 08:00–12:00 · Domingo cerrado (igual a `lib/negocio.ts`) |
 
 - **El nombre va solo como "KINEUM".** Agregarle "Kinesiología a Domicilio" o comunas al
   nombre es relleno de palabras clave y es causal de suspensión de la ficha. Las palabras
