@@ -25,7 +25,7 @@ Orden de impacto: 1) ficha de Google, 2) reseñas reales, 3) directorios de salu
 | Nombre del negocio | KINEUM |
 | Teléfono | +56 9 4864 3947 (WhatsApp también; cambiado el 4-dic-2026) |
 | Sitio | https://kineum.cl (sin www; en la ficha, con la UTM de "Enlaces de la ficha") |
-| Email | contacto@kineum.cl — recibe desde el 4-dic-2026 (reenvío gratis de Forward Email al Gmail de Ricardo, configurado en el DNS de Vercel). Solo recibe: responder desde Gmail |
+| Email | contacto@kineum.cl — recibe desde el 4-dic-2026 (reenvío gratis de ImprovMX al Gmail de Ricardo; cuenta ImprovMX de Ricardo, DNS en Vercel; Forward Email no sirve: .cl es pagado). Solo recibe: responder desde Gmail |
 | Razón social | Kineum SpA (RUT: pendiente; el publicado era inválido, ver cambios.md › Decisiones) |
 | Dirección | La particular de Ricardo en Providencia, solo para la verificación y **oculta** (marcar que no se recibe público). No se escribe en ninguna parte |
 | Área de servicio | Las 8 comunas: Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba (solo Pedro Fontova, El Carmen y Ciudad Empresarial), Santiago Centro y Chicureo (sector de Colina, desde el 24-nov-2026; falta sumarlo a la ficha) |
@@ -56,7 +56,7 @@ Orden de impacto: 1) ficha de Google, 2) reseñas reales, 3) directorios de salu
 
 ### Descripción del negocio (pegar tal cual, sin precios; usa 746 de los 750 caracteres que admite Google)
 
-> KINEUM es un servicio de kinesiología a domicilio en el sector oriente y centro de Santiago: Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba (Pedro Fontova, El Carmen y Ciudad Empresarial), Santiago Centro y Chicureo. Atendemos kinesiología geriátrica, respiratoria para adultos y niños, traumatológica, neurológica y rehabilitación después de una cirugía. El kinesiólogo llega a tu casa con camilla y equipamiento. La evaluación inicial es gratuita y recién después te decimos cuántas sesiones necesitas y cuánto cuesta. Sesiones de 60 minutos, de lunes a domingo. Es un servicio particular: emitimos boleta de honorarios después de cada sesión, reembolsable en tu Isapre y en tu seguro complementario según tu plan.
+> KINEUM es un servicio de kinesiología a domicilio en el sector oriente y centro de Santiago: Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba (Pedro Fontova, El Carmen y Ciudad Empresarial), Santiago Centro y Chicureo. Atendemos kinesiología geriátrica, respiratoria para adultos y niños, traumatológica, neurológica y rehabilitación después de una cirugía. El kinesiólogo llega a tu casa con camilla y equipamiento. La evaluación inicial es gratuita y recién después te decimos cuántas sesiones necesitas y cuánto cuesta. Sesiones de 60 minutos, de lunes a sábado. Es un servicio particular: emitimos boleta de honorarios después de cada sesión, reembolsable en tu Isapre y en tu seguro complementario según tu plan.
 
 ### Servicios (uno por especialidad)
 
