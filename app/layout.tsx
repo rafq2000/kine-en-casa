@@ -168,7 +168,8 @@ const localBusinessSchema = {
       },
     ],
   },
-  // sameAs: sin redes hasta tener cuentas de KINEUM confirmadas (T04l); las "kineencasa" se retiraron.
+  // sameAs: solo perfiles oficiales de KINEUM. Agregar la ficha de Google (Maps) cuando quede verificada.
+  sameAs: ["https://www.facebook.com/profile.php?id=61596589874417"],
 }
 
 export default function RootLayout({
