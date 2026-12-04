@@ -1,4 +1,5 @@
 # Ficha de Google y citaciones locales — lo que solo puede hacer Ricardo
+n> **4-dic-2026:** ficha creada en business.google.com (cuenta personal de Ricardo), área de servicio con las 9 zonas, teléfono +56 9 4864 3947, web y chat WhatsApp. Falta: dirección para verificar (la escribe Ricardo) y verificación.
 
 > **DIRECCIÓN: DECISIÓN DE RICARDO (23-nov-2026)**
 >
@@ -21,7 +22,7 @@ Orden de impacto: 1) ficha de Google, 2) reseñas reales, 3) directorios de salu
 | Campo | Valor |
 |---|---|
 | Nombre del negocio | KINEUM |
-| Teléfono | +56 9 9967 9593 |
+| Teléfono | +56 9 4864 3947 (WhatsApp también; cambiado el 4-dic-2026) |
 | Sitio | https://kineum.cl (sin www; en la ficha, con la UTM de "Enlaces de la ficha") |
 | Email | contacto@kineum.cl — **no usarlo mientras rebote** (ver T53) |
 | Razón social | Kineum SpA (RUT: pendiente; el publicado era inválido, ver cambios.md › Decisiones) |
@@ -29,7 +30,7 @@ Orden de impacto: 1) ficha de Google, 2) reseñas reales, 3) directorios de salu
 | Área de servicio | Las 8 comunas: Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba (solo Pedro Fontova, El Carmen y Ciudad Empresarial), Santiago Centro y Chicureo (sector de Colina, desde el 24-nov-2026; falta sumarlo a la ficha) |
 | Categoría principal | Kinesiólogo |
 | Categorías secundarias | Kinesioterapista · Servicio de asistencia sanitaria domiciliaria |
-| Horario | Lunes a viernes 08:00–20:00 · Sábado 09:00–18:00 · Domingo 10:00–16:00 (igual al del sitio y a `lib/negocio.ts`; valor seguro mientras Ricardo no responda T04b) |
+| Horario | Lunes a viernes 08:00–20:00 (igual a `lib/negocio.ts`) |
 
 - **El nombre va solo como "KINEUM".** Agregarle "Kinesiología a Domicilio" o comunas al
   nombre es relleno de palabras clave y es causal de suspensión de la ficha. Las palabras
