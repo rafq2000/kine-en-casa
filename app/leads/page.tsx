@@ -2,6 +2,7 @@
 import type { Metadata } from "next"
 import { revalidatePath } from "next/cache"
 import { ESTADOS, actualizarLead, listarLeads } from "@/lib/leads-store"
+import { listarClics, type Clic } from "@/lib/clics-store"
 
 export const dynamic = "force-dynamic"
 export const metadata: Metadata = { title: "Leads | KINEUM", robots: { index: false, follow: false } }
@@ -21,7 +22,7 @@ const COLOR: Record<string, string> = {
 }
 
 export default async function Page() {
-    const leads = await listarLeads()
+    const [leads, clics] = await Promise.all([listarLeads(), listarClics().catch((): Clic[] => [])])
     const cuenta = (e: string) => leads.filter((l) => l.estado === e).length
 
     return (
@@ -81,6 +82,66 @@ export default async function Page() {
                     )
                 })}
             </ul>
+
+            <ClicsWhatsApp clics={clics} />
         </main>
+    )
+}
+
+// Clics anónimos a WhatsApp y al teléfono desde kineum.cl (registro en /api/clic). No incluye los
+// anuncios con botón de WhatsApp de Meta: esos abren el chat directo y se cuentan en Meta.
+function ClicsWhatsApp({ clics }: { clics: Clic[] }) {
+    const hace = (dias: number) => {
+        const lim = Date.now() - dias * 86400000
+        return clics.filter((c) => Date.parse(c.id.slice(0, 10)) >= lim - 86400000).length
+    }
+    const porPagina = Object.entries(
+        clics.reduce<Record<string, number>>((a, c) => ((a[c.pagina] = (a[c.pagina] ?? 0) + 1), a), {}),
+    )
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 10)
+    return (
+        <section className="mt-12">
+            <h2 className="text-2xl font-serif font-bold text-slate-900 mb-2">Clics a WhatsApp y teléfono desde la web</h2>
+            <p className="text-slate-600 mb-4">
+                Últimos 7 días: {hace(7)} · últimos 30 días: {hace(30)} · registrados: {clics.length}
+                {clics.length >= 300 ? " (se muestran los 300 más recientes)" : ""}
+            </p>
+            {clics.length === 0 ? (
+                <p className="text-slate-600">Todavía no hay clics registrados.</p>
+            ) : (
+                <>
+                    <p className="text-sm text-slate-700 mb-4">
+                        Páginas que más llevan a WhatsApp: {porPagina.map(([p, n]) => `${p} (${n})`).join(" · ")}
+                    </p>
+                    <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+                        <table className="w-full text-sm">
+                            <thead className="bg-slate-50 text-left text-slate-600">
+                                <tr>
+                                    <th className="px-3 py-2">Fecha</th>
+                                    <th className="px-3 py-2">Tipo</th>
+                                    <th className="px-3 py-2">Página</th>
+                                    <th className="px-3 py-2">Botón</th>
+                                    <th className="px-3 py-2">Anuncio</th>
+                                    <th className="px-3 py-2">Origen</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {clics.slice(0, 100).map((c) => (
+                                    <tr key={c.id} className="border-t border-slate-100">
+                                        <td className="px-3 py-2 whitespace-nowrap">{c.fecha}</td>
+                                        <td className="px-3 py-2">{c.tipo === "telefono" ? "Teléfono" : "WhatsApp"}</td>
+                                        <td className="px-3 py-2">{c.pagina}</td>
+                                        <td className="px-3 py-2">{c.ubicacion}</td>
+                                        <td className="px-3 py-2">{c.anuncio || "—"}</td>
+                                        <td className="px-3 py-2">{c.origen}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                </>
+            )}
+        </section>
     )
 }

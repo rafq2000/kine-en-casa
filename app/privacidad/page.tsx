@@ -133,9 +133,15 @@ export default function Page() {
                         aproximados, el tipo de dispositivo y el navegador.
                     </p>
                     <p className={p}>
-                        Solo en la página de la evaluación gratuita usamos además el píxel de Meta (Facebook e
-                        Instagram), que registra la visita y si enviaste el formulario, para medir qué anuncios funcionan
-                        y mostrarlos a personas parecidas. No le enviamos tus respuestas, tu nombre ni tu número.
+                        En todo el sitio usamos además el píxel de Meta (Facebook e Instagram), que registra las páginas
+                        que visitas, si tocas un botón de WhatsApp o de llamada y si enviaste el formulario, para medir
+                        qué anuncios funcionan y mostrarlos a personas parecidas. No le enviamos tus respuestas, tu nombre
+                        ni tu número.
+                    </p>
+                    <p className={p}>
+                        Cuando tocas un botón de WhatsApp o de llamada, también guardamos en un registro privado de KINEUM
+                        la página desde la que lo tocaste, qué botón fue y desde qué sitio llegaste. Ese registro no
+                        incluye tu nombre, tu número ni nada que te identifique.
                     </p>
 
                     <h2 className={h2}>Formulario de evaluación</h2>
