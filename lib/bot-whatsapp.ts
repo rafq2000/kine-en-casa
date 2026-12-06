@@ -1,0 +1,204 @@
+// Bot de WhatsApp de KINEUM (+56 9 4864 3947), separado del de InnovaKids: cuenta YCloud propia de KINEUM.
+// YCloud → /api/whatsapp → este archivo → IA → respuesta por YCloud. Guion y flujo en operacion/bot-whatsapp-kineum.md.
+// Memoria por contacto en Vercel Blob privado: bot/conv/<teléfono>.json. La ficha completa queda como lead en /leads.
+// Variables de Vercel: YCLOUD_API_KEY_KINEUM, YCLOUD_WEBHOOK_SECRET_KINEUM, ANTHROPIC_API_KEY u OPENAI_API_KEY,
+// BOT_WHATSAPP_ACTIVO=1 (interruptor), KINEUM_AVISO_TEL (opcional: tu WhatsApp para avisos, ej. 569XXXXXXXX).
+import { get, put } from "@vercel/blob"
+import { createHmac, timingSafeEqual } from "node:crypto"
+import { WHATSAPP } from "@/lib/contacto.mjs"
+import { guardarLead } from "@/lib/leads-store"
+
+// Solo estas comunas (decisión de Ricardo, 5-dic-2026). Cambiar aquí si se agregan.
+export const COMUNAS_BOT = ["Las Condes", "Vitacura", "Lo Barnechea", "Chicureo", "La Reina", "Providencia", "Ñuñoa"]
+
+const OPC = { access: "private" as const }
+const PAUSA_HUMANO_MS = 12 * 60 * 60 * 1000 // si Ricardo escribe a mano, el bot se calla 12 h con esa persona
+const ESPERA_AGRUPAR_MS = 9000 // espera a que la persona termine de mandar sus burbujas
+const MAX_TURNOS = 40
+
+type Turno = { rol: "paciente" | "kineum"; texto: string; t: number }
+type Ficha = Partial<Record<"comuna" | "direccion" | "paciente" | "edad" | "condicion" | "tratamiento" | "orden" | "movilidad" | "desde" | "prevision" | "disponibilidad", string>>
+export type Conversacion = {
+    tel: string
+    nombrePerfil: string
+    anuncio: string
+    turnos: Turno[]
+    ficha: Ficha
+    estado: "conversando" | "fuera_zona" | "completa" | "derivada" | "urgencia"
+    pausadoHasta: number
+    ultimoEntrante: string
+    leadGuardado: boolean
+}
+
+// ---------- seguridad del webhook ----------
+/** YCloud firma cada webhook: cabecera «YCloud-Signature: t=<ts>,s=<hmac-sha256 hex de "<ts>.<cuerpo>">». */
+export function firmaValida(cuerpo: string, cabecera: string | null): boolean {
+    const secreto = process.env.YCLOUD_WEBHOOK_SECRET_KINEUM
+    if (!secreto || !cabecera) return false
+    const partes = Object.fromEntries(cabecera.split(",").map((p) => p.trim().split("=") as [string, string]))
+    if (!partes.t || !partes.s) return false
+    if (Math.abs(Date.now() / 1000 - Number(partes.t)) > 600) return false
+    const esperada = createHmac("sha256", secreto).update(`${partes.t}.${cuerpo}`).digest("hex")
+    const a = Buffer.from(esperada), b = Buffer.from(partes.s)
+    return a.length === b.length && timingSafeEqual(a, b)
+}
+
+// ---------- memoria ----------
+const ruta = (tel: string) => `bot/conv/${tel}.json`
+export async function leerConv(tel: string): Promise<Conversacion | null> {
+    try {
+        const r = await get(ruta(tel), { ...OPC, useCache: false })
+        return r?.stream ? (JSON.parse(await new Response(r.stream).text()) as Conversacion) : null
+    } catch {
+        return null
+    }
+}
+export async function guardarConv(c: Conversacion) {
+    c.turnos = c.turnos.slice(-MAX_TURNOS)
+    await put(ruta(c.tel), JSON.stringify(c), { ...OPC, contentType: "application/json", addRandomSuffix: false, allowOverwrite: true })
+}
+export function convNueva(tel: string, nombrePerfil: string, anuncio: string): Conversacion {
+    return { tel, nombrePerfil, anuncio, turnos: [], ficha: {}, estado: "conversando", pausadoHasta: 0, ultimoEntrante: "", leadGuardado: false }
+}
+
+// ---------- YCloud ----------
+const ycHeaders = () => ({ "X-API-Key": process.env.YCLOUD_API_KEY_KINEUM ?? "", "Content-Type": "application/json" })
+
+export async function enviarTexto(to: string, body: string) {
+    const r = await fetch("https://api.ycloud.com/v2/whatsapp/messages", {
+        method: "POST",
+        headers: ycHeaders(),
+        body: JSON.stringify({ from: `+${WHATSAPP}`, to: `+${to}`, type: "text", text: { body } }),
+    })
+    return r.ok
+}
+
+/** Marca leído y muestra «escribiendo…» (si YCloud no lo soporta, no pasa nada). */
+export async function escribiendo(idEntrante: string) {
+    if (!idEntrante) return
+    await fetch(`https://api.ycloud.com/v2/whatsapp/inboundMessages/${idEntrante}/typingIndicator`, { method: "POST", headers: ycHeaders() }).catch(() => {})
+}
+
+/** Transcribe un audio (solo si hay OPENAI_API_KEY). */
+export async function transcribir(link: string): Promise<string | null> {
+    const key = process.env.OPENAI_API_KEY
+    if (!key || !link) return null
+    try {
+        const audio = await fetch(link, { headers: { "X-API-Key": process.env.YCLOUD_API_KEY_KINEUM ?? "" } })
+        if (!audio.ok) return null
+        const fd = new FormData()
+        fd.append("file", new Blob([await audio.arrayBuffer()], { type: "audio/ogg" }), "audio.ogg")
+        fd.append("model", "whisper-1")
+        fd.append("language", "es")
+        const r = await fetch("https://api.openai.com/v1/audio/transcriptions", { method: "POST", headers: { Authorization: `Bearer ${key}` }, body: fd })
+        return r.ok ? ((await r.json()) as { text: string }).text : null
+    } catch {
+        return null
+    }
+}
+
+// ---------- IA ----------
+const GUION = `Eres Javiera, coordinadora de pacientes de KINEUM, kinesiología a domicilio en Santiago. Escribes por WhatsApp como una persona real: cálida, cercana, español de Chile con tuteo, frases cortas, sin listas, máximo 1 emoji por mensaje y no en todos. Nunca hables de IA, sistemas ni formularios.
+
+Si te preguntan directamente si eres un bot o una persona, no mientas: eres la asistente virtual de KINEUM y Ricardo, el kinesiólogo a cargo, revisa cada caso y puede escribir él mismo.
+
+OBJETIVO: completar la ficha del paciente para agendar la evaluación gratuita a domicilio. Haz UNA pregunta por mensaje (dos solo si son muy cortas). No repitas lo ya respondido. Si la persona pregunta algo, respóndelo primero y luego sigue.
+
+ORDEN:
+1. COMUNA, siempre primero. Atendemos SOLO en: ${COMUNAS_BOT.join(", ")}. Si dice un sector (La Dehesa, Los Dominicos, Plaza Ñuñoa, Piedra Roja…) deduce la comuna; si dudas, pregunta. Si está fuera: agradece, explica con amabilidad que por ahora no llegamos ahí y despídete (estado fuera_zona). No sigas preguntando.
+2. Nombre y edad del paciente (puede ser un familiar de quien escribe).
+3. Condición o enfermedad (operación de cadera o rodilla, fractura, ACV, Parkinson, EPOC, dolor lumbar, alta reciente…).
+4. Qué tratamiento necesita o le indicó el médico (motor, respiratorio, neurológico, post operatorio…). Si no sabe, tranquilízalo: lo vemos en la evaluación.
+5. Si tiene orden médica; si tiene, que mande una foto. Si no: la evaluación es gratis y no la necesita, pero para iniciar el tratamiento y para reembolsar sí; que se la pida a su médico.
+6. Cómo se moviliza (camina solo, bastón o andador, silla de ruedas, en cama).
+7. Desde cuándo está así y si tuvo alta de clínica hace poco.
+8. Previsión: Isapre, Fonasa o seguro complementario.
+9. Días y horario que le acomodan (lunes a sábado) y la dirección.
+Cuando tengas todo: resume en 2–3 líneas lo que entendiste y dile que Ricardo le confirma el día y la hora de la evaluación en breve (estado completa). Si después sigue escribiendo, responde cordialmente.
+
+DATOS QUE PUEDES DAR:
+- Evaluación inicial gratis, en su casa, ~60 min; el kinesiólogo propone plan y número de sesiones antes de que decida.
+- Sesiones de 60 minutos, lunes a sábado; el kinesiólogo lleva camilla y equipos.
+- Precios solo si preguntan: plan Essential 4 sesiones al mes $160.000; plan Premium 10 sesiones al mes, $35.000 por sesión.
+- Reembolso: somos servicio particular; entregamos boleta de honorarios electrónica con el código 06 01 106, fechas de las sesiones y datos del kinesiólogo; se presenta a la Isapre con la orden médica y luego al seguro complementario. Cuánto devuelven depende de su plan.
+- No tenemos convenio con Isapres ni bonos Fonasa.
+
+NUNCA: diagnosticar, indicar ejercicios o medicamentos, prometer resultados o montos, inventar horarios, nombres o datos que no estén aquí. No confirmes una hora: eso lo hace Ricardo.
+
+URGENCIAS: falta de aire fuerte, dolor de pecho, pérdida súbita de fuerza o del habla, golpe en la cabeza tras una caída, fiebre alta con dificultad para respirar → dile que llame al 131 (SAMU) o vaya a urgencias ahora (estado urgencia).
+
+DERIVAR A RICARDO (estado derivada; dile que Ricardo le escribe personalmente) si: pide hablar con una persona, está molesto, hace una consulta clínica específica o algo que no está aquí.
+
+RESPONDE SOLO con JSON válido, sin texto fuera:
+{"mensajes": ["burbuja 1", "burbuja 2 opcional"], "ficha": {"comuna": "", "direccion": "", "paciente": "", "edad": "", "condicion": "", "tratamiento": "", "orden": "", "movilidad": "", "desde": "", "prevision": "", "disponibilidad": ""}, "estado": "conversando|fuera_zona|completa|derivada|urgencia"}
+En "ficha" pon todo lo que sepas hasta ahora (vacío si no se sabe). Máximo 2 burbujas, cada una de 1 a 3 frases.`
+
+type Respuesta = { mensajes: string[]; ficha: Ficha; estado: Conversacion["estado"] }
+
+export async function pensar(c: Conversacion): Promise<Respuesta | null> {
+    const contexto = `Contacto: ${c.nombrePerfil || "sin nombre"}${c.anuncio ? ` · llegó por el anuncio ${c.anuncio}` : ""}. Ficha hasta ahora: ${JSON.stringify(c.ficha)}`
+    const historial = c.turnos.map((t) => ({ role: t.rol === "paciente" ? "user" : "assistant", content: t.texto }))
+    // la API exige alternar roles: se juntan turnos seguidos del mismo rol
+    const msgs: { role: string; content: string }[] = []
+    for (const m of historial) {
+        const prev = msgs[msgs.length - 1]
+        if (prev && prev.role === m.role) prev.content += `\n${m.content}`
+        else msgs.push({ ...m })
+    }
+    if (msgs[0]?.role !== "user") msgs.unshift({ role: "user", content: "(inicio de conversación)" })
+    let texto = ""
+    try {
+        if (process.env.ANTHROPIC_API_KEY) {
+            const r = await fetch("https://api.anthropic.com/v1/messages", {
+                method: "POST",
+                headers: { "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+                body: JSON.stringify({ model: process.env.BOT_MODELO ?? "claude-haiku-5-5", max_tokens: 700, system: `${GUION}\n\n${contexto}`, messages: msgs }),
+            })
+            if (!r.ok) return null
+            texto = ((await r.json()) as { content: { text?: string }[] }).content.map((b) => b.text ?? "").join("")
+        } else if (process.env.OPENAI_API_KEY) {
+            const r = await fetch("https://api.openai.com/v1/chat/completions", {
+                method: "POST",
+                headers: { Authorization: `Bearer ${process.env.OPENAI_API_KEY}`, "content-type": "application/json" },
+                body: JSON.stringify({ model: process.env.BOT_MODELO ?? "gpt-4o-mini", response_format: { type: "json_object" }, messages: [{ role: "system", content: `${GUION}\n\n${contexto}` }, ...msgs] }),
+            })
+            if (!r.ok) return null
+            texto = ((await r.json()) as { choices: { message: { content: string } }[] }).choices[0].message.content
+        } else return null
+        const j = JSON.parse(texto.slice(texto.indexOf("{"), texto.lastIndexOf("}") + 1)) as Respuesta
+        if (!Array.isArray(j.mensajes) || !j.mensajes.length) return null
+        return { mensajes: j.mensajes.filter((m) => typeof m === "string" && m.trim()).slice(0, 2), ficha: j.ficha ?? {}, estado: j.estado ?? "conversando" }
+    } catch {
+        return null
+    }
+}
+
+// ---------- ficha → /leads y aviso ----------
+export async function registrarFicha(c: Conversacion) {
+    const f = c.ficha
+    const fecha = new Date().toLocaleString("es-CL", { timeZone: "America/Santiago" })
+    const ok = await guardarLead(
+        {
+            nombre: `${f.paciente || c.nombrePerfil || "Sin nombre"}${f.edad ? ` (${f.edad})` : ""} · vía bot WhatsApp`,
+            telefono: c.tel,
+            zona: [f.comuna, f.direccion].filter(Boolean).join(" · "),
+            motivo: [f.condicion, f.tratamiento, f.movilidad, f.desde].filter(Boolean).join(" · "),
+            quien: c.estado === "completa" ? "Ficha completa" : `Bot: ${c.estado}`,
+            orden: f.orden || "",
+            cuando: f.disponibilidad || "",
+            reembolso: f.prevision || "",
+            anuncio: c.anuncio,
+        } as Parameters<typeof guardarLead>[0],
+        fecha,
+    )
+    const aviso = process.env.KINEUM_AVISO_TEL
+    if (aviso) {
+        const titulo = { completa: "🆕 Paciente listo para agendar", derivada: "🙋 Pide hablar contigo", urgencia: "🚨 Posible urgencia", fuera_zona: "Fuera de zona", conversando: "" }[c.estado]
+        await enviarTexto(aviso, `${titulo} · KINEUM\n+${c.tel}${c.anuncio ? ` · anuncio ${c.anuncio}` : ""}\n${Object.entries(f).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join("\n")}`).catch(() => false)
+    }
+    return ok
+}
+
+export const dormir = (ms: number) => new Promise((r) => setTimeout(r, ms))
+export const pausaEscritura = (texto: string) => Math.min(6000, 1500 + texto.length * 35) // ~como alguien que escribe rápido
+export { ESPERA_AGRUPAR_MS, PAUSA_HUMANO_MS }
