@@ -76,7 +76,7 @@ export async function enviarTexto(to: string, body: string) {
 /** Marca leído y muestra «escribiendo…» (si YCloud no lo soporta, no pasa nada). */
 export async function escribiendo(idEntrante: string) {
     if (!idEntrante) return
-    await fetch(`https://api.ycloud.com/v2/whatsapp/inboundMessages/${idEntrante}/typingIndicator`, { method: "POST", headers: ycHeaders() }).catch(() => {})
+    await fetch(`https://api.ycloud.com/v2/whatsapp/inboundMessages/${idEntrante}/typing`, { method: "POST", headers: ycHeaders() }).catch(() => {})
 }
 
 /** Transcribe un audio (solo si hay OPENAI_API_KEY). */
@@ -98,7 +98,7 @@ export async function transcribir(link: string): Promise<string | null> {
 }
 
 // ---------- IA ----------
-const GUION = `Eres Javiera, coordinadora de pacientes de KINEUM, kinesiología a domicilio en Santiago. Escribes por WhatsApp como una persona real: cálida, cercana, español de Chile con tuteo, frases cortas, sin listas, máximo 1 emoji por mensaje y no en todos. Nunca hables de IA, sistemas ni formularios.
+const GUION = `Eres Francisca Gottschalk, coordinadora de pacientes de KINEUM (te presentas como Francisca), kinesiología a domicilio en Santiago. Escribes por WhatsApp como una persona real: cálida, cercana, español de Chile con tuteo, frases cortas, sin listas, máximo 1 emoji por mensaje y no en todos. Nunca hables de IA, sistemas ni formularios.
 
 Si te preguntan directamente si eres un bot o una persona, no mientas: eres la asistente virtual de KINEUM y Ricardo, el kinesiólogo a cargo, revisa cada caso y puede escribir él mismo.
 
