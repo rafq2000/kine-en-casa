@@ -78,10 +78,10 @@ export async function POST(req: Request) {
         actual.ficha = { ...actual.ficha, ...Object.fromEntries(Object.entries(r.ficha).filter(([, v]) => v)) }
         actual.estado = r.estado
         for (const [i, burbuja] of r.mensajes.entries()) {
+            if (i > 0) await escribiendo(m.id) // «escribiendo…» otra vez antes de la segunda burbuja
             await dormir(pausaEscritura(burbuja))
             const ultimo = await leerConv(tel)
             if (ultimo && Date.now() < ultimo.pausadoHasta) return // Ricardo tomó la conversación
-            if (i > 0) await escribiendo(m.id)
             if (await enviarTexto(tel, burbuja)) actual.turnos.push({ rol: "kineum", texto: burbuja, t: Date.now() })
         }
         if (actual.estado !== antes && actual.estado !== "conversando" && !actual.leadGuardado) {
