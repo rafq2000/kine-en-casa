@@ -63,8 +63,8 @@ export async function POST(req: Request) {
         c.ultimoEntrante = m.id ?? String(Date.now())
         await guardarConv(c)
 
-        // Cerrada la conversación (ficha completa, fuera de zona, derivada o urgencia) el bot no vuelve a hablar: sigue Ricardo.
-        if (Date.now() < c.pausadoHasta || c.estado !== "conversando") return
+        // Cerrada la conversación (ficha completa, derivada o urgencia) el bot no vuelve a hablar: sigue Francisca. Fuera de zona sí responde, por si cambia de comuna.
+        if (Date.now() < c.pausadoHasta || ["completa", "derivada", "urgencia"].includes(c.estado)) return
 
         // Agrupa burbujas: si llegó otro mensaje durante la espera, responde esa otra ejecución.
         await dormir(ESPERA_AGRUPAR_MS)
