@@ -135,7 +135,7 @@ export const blogPosts = [
 <p>Puede, si se hace sin saber qué está permitido. Después de una cirugía, una fractura o una prótesis hay movimientos prohibidos y cargas limitadas por el médico tratante. Por eso la primera visita se dedica a revisar el diagnóstico y las indicaciones, y la rutina que se le deja al cuidador es específica para ese paciente.</p>
 
 <h3>¿Necesito orden médica?</h3>
-<p>La evaluación inicial es gratuita y no requiere orden. Para el tratamiento kinesiológico sí corresponde tener indicación médica escrita, y además tu Isapre o seguro complementario habitualmente la exige para reembolsar. Lo explicamos en detalle en <a href="/blog/kinesiologo-sin-orden-medica">esta guía sobre la orden médica</a>.</p>
+<p>La evaluación inicial es gratuita, pero siempre requiere orden médica de kinesiología, igual que el tratamiento, que según el reglamento exige indicación médica escrita, y además tu Isapre o seguro complementario habitualmente la exige para reembolsar. Lo explicamos en detalle en <a href="/blog/kinesiologo-sin-orden-medica">esta guía sobre la orden médica</a>.</p>
 
 <h3>¿Es reembolsable?</h3>
 <p>Es un servicio particular: pagas la sesión y recibes boleta de honorarios electrónica, que puedes presentar en tu Isapre y en tu seguro complementario. Lo que te devuelven depende de la cobertura de tu plan, y no tenemos convenio con isapres, clínicas ni hospitales.</p>
@@ -222,7 +222,7 @@ export const blogPosts = [
 </ul>
 <p>Con eso te decimos dos cosas: si tu caso es de kinesiología o corresponde derivarte a urgencia, y qué horario real tenemos. En nuestras comunas de cobertura la primera visita se coordina habitualmente dentro de 24 horas, según la agenda; no te prometemos una hora antes de revisarla. Atendemos en Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba, Santiago Centro y Chicureo: revisa tu comuna en <a href="/cobertura">nuestra cobertura</a>.</p>
 <p>Atendemos de lunes a sábado y la <strong>evaluación inicial es gratuita</strong>: el kinesiólogo llega, evalúa, te explica lo que ve y recién ahí se define si hace falta un plan de sesiones y de cuántas. Los valores por sesión y por plan están en <a href="/precios">precios y planes</a>.</p>
-<p>Sobre la orden médica: si no la tienes, escríbenos igual, pero conviene que sepas que el tratamiento kinesiológico en Chile se aplica con indicación médica escrita y que tu Isapre o seguro complementario te la va a pedir para reembolsar. Lo explicamos completo en <a href="/blog/kinesiologo-sin-orden-medica">¿puedo ir al kinesiólogo sin orden médica?</a>.</p>
+<p>Sobre la orden médica: la pedimos siempre, desde la evaluación gratuita. Si no la tienes, pídesela a tu médico antes de agendar; el tratamiento kinesiológico en Chile se aplica con indicación médica escrita y que tu Isapre o seguro complementario te la va a pedir para reembolsar. Lo explicamos completo en <a href="/blog/kinesiologo-sin-orden-medica">¿puedo ir al kinesiólogo sin orden médica?</a>.</p>
 
 <h2>Preguntas frecuentes</h2>
 
@@ -328,7 +328,7 @@ export const blogPosts = [
 <h3>¿Cómo sé si alguien no es kinesiólogo titulado?</h3>
 <p>Si evita darte su nombre completo o su RUT, no aparece en el registro de la Superintendencia de Salud y tampoco te muestra su certificado de título, no te evalúa antes de tratar o te promete un resultado garantizado en un número fijo de sesiones, son señales para detenerte y buscar otro profesional.</p>
 <h3>¿Necesito orden médica para una sesión a domicilio?</h3>
-<p>Puedes pedir una evaluación, pero el reglamento que en LeyChile aparece como no derogado establece que el tratamiento kinesiológico se aplica por indicación y orden médica escrita, y tu Isapre o seguro te la va a pedir para reembolsar.</p>
+<p>Sí. En KINEUM incluso la evaluación gratuita se hace solo con orden médica, porque el reglamento que en LeyChile aparece como no derogado establece que el tratamiento kinesiológico se aplica por indicación y orden médica escrita, y tu Isapre o seguro te la va a pedir para reembolsar.</p>
 <h3>¿En qué comunas de Santiago atienden a domicilio?</h3>
 <p>KINEUM atiende de lunes a sábado en 8 comunas del sector oriente y centro de Santiago y en Chicureo (Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba, Santiago Centro y Chicureo); puedes revisar el listado actualizado en la <a href="/cobertura">página de cobertura</a>. KINEUM no tiene convenio con clínicas, hospitales ni isapres: la atención es particular y con boleta.</p>
 
@@ -336,8 +336,8 @@ export const blogPosts = [
   },
   {
     slug: "kinesiologo-sin-orden-medica",
-    seoTitle: "¿Kinesiólogo sin Orden Médica? Evaluación Sí, Tratamiento No",
-    seoDescription: "Puedes pedir una evaluación sin orden médica, pero en Chile el tratamiento kinesiológico exige orden escrita (Decreto 1.082 de 1958). Qué debe decir.",
+    seoTitle: "¿Kinesiólogo sin Orden Médica? Qué Dice la Norma y tu Isapre",
+    seoDescription: "En Chile la kinesiología exige orden médica escrita (Decreto 1.082 de 1958) y en KINEUM la pedimos desde la evaluación gratuita. Qué debe decir.",
     title: "¿Puedo ir al kinesiólogo sin orden médica? Lo que dice la norma y lo que pide tu Isapre",
     subtitle: "Si se puede o no, por qué conviene tenerla, qué debe decir la orden y cómo afecta al reembolso en tu Isapre y tu seguro complementario.",
     author: "Equipo Clínico KINEUM",
@@ -348,7 +348,7 @@ export const blogPosts = [
     category: "Precios y reembolsos",
     image: "/images/blog-sin-orden-medica.jpg",
     icon: FileText,
-    content: `<p class="lead">Te duele la espalda, te operaron hace poco o tu mamá quedó con poca movilidad después de una hospitalización, y aparece la pregunta: ¿puedo ir al kinesiólogo sin orden médica? En corto: puedes pedir una evaluación, pero en Chile el reglamento vigente dice que el tratamiento kinesiológico se aplica por orden médica escrita. Además, tu Isapre o tu seguro complementario habitualmente te la va a pedir para reembolsar. Aquí te explicamos qué dice la regla, qué debe decir la orden y qué hacer si todavía no la tienes.</p>
+    content: `<p class="lead">Te duele la espalda, te operaron hace poco o tu mamá quedó con poca movilidad después de una hospitalización, y aparece la pregunta: ¿puedo ir al kinesiólogo sin orden médica? En corto: no. En Chile el reglamento vigente dice que el tratamiento kinesiológico se aplica por orden médica escrita, y en KINEUM la pedimos siempre, incluso para la evaluación gratuita. Además, tu Isapre o tu seguro complementario habitualmente te la va a pedir para reembolsar. Aquí te explicamos qué dice la regla, qué debe decir la orden y qué hacer si todavía no la tienes.</p>
 
 <h2>¿Se puede ir al kinesiólogo sin orden médica en Chile?</h2>
 <p>La profesión se rige por el <a href="https://www.bcn.cl/leychile/navegar?idNorma=259863" rel="nofollow">Decreto N° 1.082 de 1958</a> del Ministerio de Salud Pública, que en LeyChile aparece como no derogado. Su artículo 3 dice que el kinesiólogo solo puede aplicar sus métodos terapéuticos <strong>por indicación y orden médica escrita</strong>, y lo obliga a registrar y archivar esas órdenes. El artículo 4 agrega que, en los institutos de kinesiterapia, la ficha de cada paciente debe anotar el nombre del médico que indicó el tratamiento.</p>
@@ -356,7 +356,7 @@ export const blogPosts = [
 <p>¿Y no hubo una ley para ir directo al kinesiólogo? Se han presentado proyectos en ese sentido, como el Boletín 9260-11, ingresado en 2014, y no encontramos que se haya convertido en ley. Hay otros proyectos que buscan modificar el Código Sanitario en lo que toca a las profesiones de la salud, pero no pudimos confirmar en qué etapa están. Lo concreto es que, según LeyChile, el reglamento de 1958 sigue vigente.</p>
 <p>En resumen:</p>
 <ul>
-<li><strong>Puedes consultar</strong> y pedir una evaluación para entender tu situación y saber si la kinesiología te puede ayudar.</li>
+<li><strong>La evaluación</strong> de KINEUM es gratis, pero también la hacemos solo con orden médica.</li>
 <li><strong>El tratamiento</strong> requiere una indicación médica escrita, según el reglamento vigente.</li>
 <li><strong>Para el reembolso</strong> en tu Isapre o seguro complementario, en la práctica necesitas esa orden.</li>
 </ul>
@@ -395,8 +395,8 @@ export const blogPosts = [
 <h2>Qué hacer si no tienes orden médica</h2>
 <p>Te recomendamos este camino:</p>
 <ol>
-<li><strong>Agenda la evaluación inicial gratuita de KINEUM.</strong> Para esa evaluación no te pedimos orden médica. Nos sirve para conocer tu situación, ver cómo te mueves en tu casa y decirte si la kinesiología te puede ayudar.</li>
-<li><strong>Consulta a tu médico</strong> para que haga el diagnóstico y, si corresponde, te dé la orden. Nuestra evaluación no es un diagnóstico médico: no reemplaza la orden y no sirve para reembolsar.</li>
+<li><strong>Consulta a tu médico</strong> para que haga el diagnóstico y, si corresponde, te dé la orden de kinesiología.</li>
+<li><strong>Agenda la evaluación inicial gratuita de KINEUM con la orden.</strong> La evaluación es gratis, pero siempre la hacemos con orden médica. Nos sirve para conocer tu situación, ver cómo te mueves en tu casa y proponerte un plan.</li>
 <li><strong>Empieza el plan con la orden en mano.</strong> Así el tratamiento sigue la indicación médica y puedes pedir el reembolso.</li>
 </ol>
 <p>En KINEUM la atención es particular: tú pagas la sesión y recibes una <strong>boleta de honorarios electrónica</strong>. Esa boleta la presentas junto con la orden y los documentos que pida tu Isapre o tu seguro complementario. El trámite lo haces tú, porque no tenemos convenio con isapres, clínicas ni aseguradoras. Puedes ver el proceso completo en <a href="/como-funciona">cómo funciona KINEUM</a> y los valores de cada plan en <a href="/precios">nuestros precios</a>.</p>
@@ -404,13 +404,13 @@ export const blogPosts = [
 <h2>Preguntas frecuentes sobre la orden médica y el kinesiólogo</h2>
 
 <h3>¿Necesito orden médica para ir al kinesiólogo en Chile?</h3>
-<p>El Decreto 1.082, que según LeyChile sigue vigente, dice que el kinesiólogo aplica sus tratamientos por indicación y orden médica escrita. Puedes pedir una evaluación sin ella, pero para el tratamiento la necesitas, y para reembolsar también.</p>
+<p>El Decreto 1.082, que según LeyChile sigue vigente, dice que el kinesiólogo aplica sus tratamientos por indicación y orden médica escrita. En KINEUM la pedimos siempre, incluso para la evaluación gratuita, y la necesitas también para reembolsar.</p>
 
 <h3>¿Mi Isapre me reembolsa la kinesiología sin orden médica?</h3>
 <p>Lo más probable es que no. La Superintendencia de Salud dice que para acceder a la cobertura basta la orden médica de derivación, y varias isapres (Cruz Blanca, Nueva Masvida y Colmena) la piden expresamente para kinesiología.</p>
 
 <h3>¿La evaluación gratuita de KINEUM reemplaza la orden médica?</h3>
-<p>No. Es una evaluación kinesiológica para orientarte, no un diagnóstico médico, y tampoco te sirve para respaldar el reembolso.</p>
+<p>No. La evaluación es gratis, pero siempre la hacemos con orden médica: es una evaluación kinesiológica para orientarte, no un diagnóstico médico, y tampoco respalda el reembolso.</p>
 
 <h3>¿Cuánto tiempo dura la orden médica de kinesiología?</h3>
 <p>No hay un plazo único fijado por una norma general. Depende de cada isapre o aseguradora, así que confírmalo con la tuya antes de empezar las sesiones.</p>
@@ -444,7 +444,7 @@ export const blogPosts = [
 <p>Para aprovechar bien la primera visita, conviene tener reunido lo siguiente:</p>
 <ul>
 <li><strong>Exámenes e imágenes</strong>: radiografías, resonancias, ecografías y sus informes. El informe escrito es lo más útil.</li>
-<li><strong>Orden médica</strong>, si la tienes. Para la evaluación inicial no es obligatoria; para iniciar el tratamiento sí, porque el reglamento de la profesión exige indicación médica escrita, y también la vas a necesitar para pedir reembolso en tu Isapre o seguro complementario. Lo explicamos en detalle en <a href="/blog/kinesiologo-sin-orden-medica">si puedes ir al kinesiólogo sin orden médica</a>.</li>
+<li><strong>Orden médica</strong> de kinesiología: la pedimos siempre, también para la evaluación inicial gratuita, porque el reglamento de la profesión exige indicación médica escrita, y también la vas a necesitar para pedir reembolso en tu Isapre o seguro complementario. Lo explicamos en detalle en <a href="/blog/kinesiologo-sin-orden-medica">si puedes ir al kinesiólogo sin orden médica</a>.</li>
 <li><strong>Lista de medicamentos</strong> actuales, con dosis. Algunos fármacos, como anticoagulantes o medicamentos para la presión, influyen en cómo se planifica el ejercicio.</li>
 <li><strong>Epicrisis o indicaciones del cirujano</strong>, si vienes de una operación, con las restricciones de carga o de movimiento que te dieron.</li>
 <li>Ropa cómoda que permita moverse y dejar a la vista la zona a tratar.</li>
@@ -512,7 +512,7 @@ export const blogPosts = [
 <h3>¿Tengo que comprar algún equipo?</h3>
 <p>No. El kinesiólogo lleva camilla, equipos de fisioterapia, bandas, pesas y elementos de medición. Si más adelante conviene tener algo en casa para tus ejercicios, se conversa, pero no es un requisito.</p>
 <h3>¿Necesito orden médica para la primera visita?</h3>
-<p>Para la evaluación inicial no. Para iniciar el tratamiento sí: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Conviene solicitarla a tu médico desde el principio.</p>
+<p>Sí, siempre. La evaluación inicial es gratis, pero la hacemos solo con orden médica de kinesiología, igual que el tratamiento: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Conviene solicitarla a tu médico desde el principio.</p>
 <h3>¿Cada cuánto son las sesiones?</h3>
 <p>Depende del diagnóstico y de tus objetivos. La frecuencia se define en la evaluación inicial y se ajusta según cómo evolucionas. Lo explicamos en <a href="/blog/cuantas-sesiones-de-kinesiologia-necesito">cuántas sesiones de kinesiología necesitas según tu caso</a>.</p>
 <h3>¿Qué pasa si ese día amanezco con más dolor?</h3>
@@ -941,7 +941,7 @@ export const blogPosts = [
 <h3>¿Cuánto rato puede quedarse en el suelo esperando?</h3>
 <p>Lo menos posible. Quedarse mucho rato en el suelo también tiene riesgos, como enfriarse o deshidratarse. Si no puede levantarse, llama al 131, abrígalo y acompáñalo. No esperes a ver si mejora solo.</p>
 <h3>¿Necesito orden médica para que lo vea un kinesiólogo?</h3>
-<p>Para la evaluación inicial no. Para iniciar el tratamiento sí: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Te lo explicamos en <a href="/blog/kinesiologo-sin-orden-medica">cuándo puedes ir al kinesiólogo sin orden médica</a>; conviene pedirla en el control. Y después de una caída, lo primero es descartar lesiones con el médico.</p>
+<p>Sí, siempre. La evaluación inicial es gratis, pero la hacemos solo con orden médica de kinesiología, igual que el tratamiento: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Te lo explicamos en <a href="/blog/kinesiologo-sin-orden-medica">cuándo puedes ir al kinesiólogo sin orden médica</a>; conviene pedirla en el control. Y después de una caída, lo primero es descartar lesiones con el médico.</p>
 <h3>¿El ejercicio realmente ayuda a prevenir caídas?</h3>
 <p>El consenso profesional es que los programas de fuerza y equilibrio, bien dosificados y sostenidos en el tiempo, suelen reducir el riesgo de caídas en personas mayores. Los resultados varían según la persona.</p>
 
@@ -1350,7 +1350,7 @@ export const blogPosts = [
       <h3>¿No basta con hacer ejercicios de Kegel por mi cuenta?</h3>
       <p>A veces basta y a veces no, y ese es justamente el punto: sin evaluación no sabes si estás contrayendo el músculo correcto, ni si tu problema es de fuerza, de coordinación o de exceso de tensión. En algunos casos apretar más es exactamente lo que no corresponde.</p>
       <h3>¿Necesito orden médica para atenderme?</h3>
-      <p>Para la evaluación inicial no. Para iniciar el tratamiento sí: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Y si tienes síntomas que nunca has consultado —sangrado, dolor intenso, fiebre—, lo primero es tu médico: la kinesiología complementa el tratamiento médico, no lo reemplaza.</p>
+      <p>Sí, siempre. La evaluación inicial es gratis, pero la hacemos solo con orden médica de kinesiología, igual que el tratamiento: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Y si tienes síntomas que nunca has consultado —sangrado, dolor intenso, fiebre—, lo primero es tu médico: la kinesiología complementa el tratamiento médico, no lo reemplaza.</p>
       <h3>¿Se puede trabajar el piso pélvico durante el embarazo?</h3>
       <p>Sí, con autorización de tu médico tratante y con otro enfoque: preparación, control de la presión abdominal y manejo de molestias, más que fortalecimiento intenso.</p>
 
@@ -1427,7 +1427,7 @@ export const blogPosts = [
 <h3>¿Sirve para bajar de peso o eliminar grasa?</h3>
 <p>No. El drenaje busca mover el líquido acumulado en los tejidos; no elimina grasa ni reemplaza la cirugía, la alimentación o el ejercicio.</p>
 <h3>¿Necesito orden médica?</h3>
-<p>Para la evaluación inicial no. Para iniciar el tratamiento sí: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Además, te pedimos las indicaciones de tu cirujano para saber qué está permitido y desde cuándo.</p>
+<p>Sí, siempre. La evaluación inicial es gratis, pero la hacemos solo con orden médica de kinesiología, igual que el tratamiento: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Además, te pedimos las indicaciones de tu cirujano para saber qué está permitido y desde cuándo.</p>
 <h3>¿Atienden en mi comuna?</h3>
 <p>Atendemos a domicilio en Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba, Santiago Centro y Chicureo.</p>
 
@@ -1515,7 +1515,7 @@ export const blogPosts = [
 <h3>¿Qué hago si no quiere hacer los ejercicios?</h3>
 <p>Es frecuente, sobre todo si hay cansancio o desánimo. Ayuda partir con metas pequeñas que le importen, como ir solo al baño, y celebrar los avances. Si el desánimo dura, coméntalo con su médico.</p>
 <h3>¿Necesito orden médica?</h3>
-<p>Para la evaluación inicial no. Para iniciar el tratamiento sí: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Conviene pedirla en el control con el neurólogo.</p>
+<p>Sí, siempre. La evaluación inicial es gratis, pero la hacemos solo con orden médica de kinesiología, igual que el tratamiento: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Conviene pedirla en el control con el neurólogo.</p>
 <h3>¿Atienden en mi comuna?</h3>
 <p>Atendemos a domicilio en Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba, Santiago Centro y Chicureo.</p>
 
@@ -1614,7 +1614,7 @@ export const blogPosts = [
 <h3>¿Puedo ir a trabajar con lumbago?</h3>
 <p>Si tu trabajo lo permite, mantenerte activo suele ayudar. Si cargas peso o el dolor no te deja moverte, consulta con tu médico.</p>
 <h3>¿Necesito orden médica para el kinesiólogo?</h3>
-<p>Para la evaluación inicial no. Para iniciar el tratamiento sí: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Recibes boleta de honorarios después de cada sesión y el reembolso depende de la cobertura de tu plan; el paso a paso está en nuestra <a href="/blog/reembolso-isapre-kinesiologia">guía de reembolso</a>.</p>
+<p>Sí, siempre. La evaluación inicial es gratis, pero la hacemos solo con orden médica de kinesiología, igual que el tratamiento: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Recibes boleta de honorarios después de cada sesión y el reembolso depende de la cobertura de tu plan; el paso a paso está en nuestra <a href="/blog/reembolso-isapre-kinesiologia">guía de reembolso</a>.</p>
 <h3>¿Atienden en mi comuna?</h3>
 <p>Atendemos a domicilio en Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba, Santiago Centro y Chicureo.</p>
 
@@ -1660,7 +1660,7 @@ export const blogPosts = [
   <li><strong>Fuerza</strong> de los peroneos, los músculos que frenan que el pie se vuelva a ir hacia adentro.</li>
   <li><strong>Equilibrio:</strong> cuánto aguantas parado en un pie, comparando ambos lados.</li>
 </ul>
-<p>De ahí sale el plan y los criterios de alta. Para la evaluación inicial no te pedimos orden médica; para iniciar el tratamiento kinesiológico sí la vas a necesitar, y el kinesiólogo te orienta sobre cómo conseguirla: <a href="/blog/kinesiologo-sin-orden-medica">kinesiólogo sin orden médica</a>.</p>
+<p>De ahí sale el plan y los criterios de alta. La evaluación inicial es gratis, pero siempre la hacemos con orden médica de kinesiología; si no la tienes, pídesela a tu médico: <a href="/blog/kinesiologo-sin-orden-medica">kinesiólogo sin orden médica</a>.</p>
 
 <h2>Qué pasa en las sesiones, fase por fase</h2>
 
@@ -1813,7 +1813,7 @@ export const blogPosts = [
 <h2>Preguntas frecuentes</h2>
 
 <h3>¿Necesito orden médica para tratarme la ciática con un kinesiólogo?</h3>
-<p>Para la evaluación inicial no. Para iniciar el tratamiento sí: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Si ya la tienes, nos sirve además como antecedente clínico. Lo explicamos en <a href="/blog/kinesiologo-sin-orden-medica">atención kinesiológica sin orden médica</a>. Y si en la evaluación aparecen señales de alarma, te derivamos al médico.</p>
+<p>Sí, siempre. La evaluación inicial es gratis, pero la hacemos solo con orden médica de kinesiología, igual que el tratamiento: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Si ya la tienes, nos sirve además como antecedente clínico. Lo explicamos en <a href="/blog/kinesiologo-sin-orden-medica">atención kinesiológica sin orden médica</a>. Y si en la evaluación aparecen señales de alarma, te derivamos al médico.</p>
 
 <h3>¿Sirve la kinesiología si ya me diagnosticaron una hernia discal?</h3>
 <p>Sí. Tener una hernia en una imagen no significa que la cirugía sea el camino: buena parte de estos cuadros se maneja de forma conservadora. Lo vemos en <a href="/blog/hernia-discal-operacion">si una hernia discal se puede reabsorber sola</a>.</p>
@@ -1867,7 +1867,7 @@ export const blogPosts = [
         <li>Mira tu entorno real: la altura de tus repisas, tu silla, el lado en que duermes.</li>
         <li>Define señales de alarma y deriva al médico si aparecen: la kinesiología complementa la atención médica, no la reemplaza.</li>
       </ul>
-      <p>Para esa evaluación no necesitas orden médica; lo explicamos en <a href="/blog/kinesiologo-sin-orden-medica">kinesiólogo a domicilio sin orden médica</a>.</p>
+      <p>Esa evaluación es gratis, pero siempre la hacemos con orden médica; lo explicamos en <a href="/blog/kinesiologo-sin-orden-medica">kinesiólogo a domicilio sin orden médica</a>.</p>
 
       <h2>Qué se hace en las sesiones</h2>
       <p>Una sesión dura alrededor de 60 minutos y no es "un masaje y listo". El esquema habitual combina:</p>
@@ -1885,7 +1885,7 @@ export const blogPosts = [
       <h2>Cuántas sesiones suele tomar y qué esperar</h2>
       <p>Depende del tiempo que llevas con dolor, de tu edad, de si hubo una lesión brusca y de cuánto exige tu día a día. El trabajo de hombro por manguito rotador suele tomar varias semanas de ejercicio constante, con revisiones para ajustar la carga. No prometemos plazos: hay hombros que responden antes y otros que necesitan más tiempo.</p>
       <p>Lo que sí se puede anticipar es el orden de la mejoría: primero suele ceder el dolor nocturno, después aparece más rango sin molestia y al final vuelve la fuerza para levantar el brazo. Si a las pocas semanas nada se mueve en esos tres frentes, corresponde revisar el diagnóstico con el médico. Cómo se estima ese número lo explicamos en <a href="/blog/cuantas-sesiones-de-kinesiologia-necesito">cuántas sesiones de kinesiología necesito</a>; los planes, en <a href="/precios">nuestra página de precios</a>.</p>
-      <p>Atendemos como servicio particular, con boleta de honorarios electrónica. Ojo con un punto que confunde: para la evaluación no necesitas orden médica, pero para iniciar el tratamiento sí (el reglamento de la profesión exige indicación médica escrita), y también para pedir reembolso en tu isapre o en tu seguro complementario, así que conviene pedirla en el control médico. El detalle está en <a href="/blog/reembolso-isapre-kinesiologia">cómo pedir el reembolso de kinesiología en tu isapre</a>, y lo que te devuelvan dependerá de la cobertura de tu plan.</p>
+      <p>Atendemos como servicio particular, con boleta de honorarios electrónica. Ojo con un punto importante: la orden médica la pedimos siempre, desde la evaluación gratuita (el reglamento de la profesión exige indicación médica escrita), y también para pedir reembolso en tu isapre o en tu seguro complementario, así que conviene pedirla en el control médico. El detalle está en <a href="/blog/reembolso-isapre-kinesiologia">cómo pedir el reembolso de kinesiología en tu isapre</a>, y lo que te devuelvan dependerá de la cobertura de tu plan.</p>
 
       <h2>Señales de alarma: cuándo ver al médico</h2>
       <ul>
@@ -2027,7 +2027,7 @@ export const blogPosts = [
 <p>No. El cartílago no tiene vasos sanguíneos: se nutre del líquido sinovial, que circula cuando la articulación se mueve y se carga de forma controlada. El ejercicio bien dosificado protege la rodilla; lo que la deja indefensa es perder músculo por inactividad.</p>
 
 <h3>¿Necesito orden médica para empezar kinesiología por artrosis?</h3>
-<p>La evaluación inicial no requiere orden médica. Para el tratamiento, el reglamento vigente en Chile establece que la kinesiología se aplica por indicación médica escrita, y además tu Isapre o tu seguro complementario habitualmente te la va a pedir para reembolsar. Si aún no la tienes, se puede partir por la evaluación y gestionar la orden con tu médico. El detalle está en <a href="/blog/kinesiologo-sin-orden-medica">kinesiólogo sin orden médica</a>.</p>
+<p>La evaluación inicial es gratis, pero siempre requiere orden médica, igual que el tratamiento: el reglamento vigente en Chile establece que la kinesiología se aplica por indicación médica escrita, y además tu Isapre o tu seguro complementario habitualmente te la va a pedir para reembolsar. Si aún no la tienes, pídesela a tu médico antes de agendar. El detalle está en <a href="/blog/kinesiologo-sin-orden-medica">kinesiólogo sin orden médica</a>.</p>
 
 <h3>¿Cuánto cuesta y me lo reembolsa mi Isapre?</h3>
 <p>La evaluación inicial es gratuita; el plan Essential son $160.000 al mes por 4 sesiones y el Premium $350.000 por 10, y el Elite se cotiza según el caso. Emitimos boleta de honorarios electrónica: lo que te devuelvan depende de la cobertura de tu plan y el trámite está explicado en <a href="/blog/reembolso-isapre-kinesiologia">cómo pedir el reembolso en tu Isapre</a>.</p>
@@ -2103,7 +2103,7 @@ export const blogPosts = [
       <h3>¿Qué pasa si a los 3 meses todavía no me recupero?</h3>
       <p>La guía recomienda reevaluar o derivar a un especialista en nervio facial cuando la recuperación no es completa a los 3 meses. No significa que no haya nada que hacer: significa que conviene una evaluación más especializada.</p>
       <h3>¿Necesito orden médica?</h3>
-      <p>Para la evaluación inicial no. Para iniciar el tratamiento sí: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Recibes boleta de honorarios después de cada sesión y el reembolso depende de la cobertura de tu plan; el paso a paso está en nuestra <a href="/blog/reembolso-isapre-kinesiologia">guía de reembolso</a>.</p>
+      <p>Sí, siempre. La evaluación inicial es gratis, pero la hacemos solo con orden médica de kinesiología, igual que el tratamiento: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Recibes boleta de honorarios después de cada sesión y el reembolso depende de la cobertura de tu plan; el paso a paso está en nuestra <a href="/blog/reembolso-isapre-kinesiologia">guía de reembolso</a>.</p>
       <h3>¿Atienden en mi comuna?</h3>
       <p>Atendemos a domicilio en Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba, Santiago Centro y Chicureo.</p>
 
@@ -2413,7 +2413,7 @@ export const blogPosts = [
 <h3>¿Qué hago si tiene mucho miedo de caminar?</h3>
 <p>Es muy frecuente después de una caída. Se avanza con metas pequeñas y seguras, practicando primero con apoyo y quitándolo de a poco. Retarlo u obligarlo suele empeorar el miedo.</p>
 <h3>¿Necesito orden médica?</h3>
-<p>Para la evaluación inicial no. Para iniciar el tratamiento sí: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Conviene pedirla en el control con el traumatólogo.</p>
+<p>Sí, siempre. La evaluación inicial es gratis, pero la hacemos solo con orden médica de kinesiología, igual que el tratamiento: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Conviene pedirla en el control con el traumatólogo.</p>
 <h3>¿Atienden en mi comuna?</h3>
 <p>Atendemos a domicilio en Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba, Santiago Centro y Chicureo.</p>
 
@@ -2487,7 +2487,7 @@ export const blogPosts = [
       <h3>¿Necesito una ecografía o una resonancia?</h3>
       <p>En general no hace falta para empezar. El médico la pide si el cuadro no es típico, si hubo un traumatismo o si no evoluciona como se espera.</p>
       <h3>¿Necesito orden médica para el kinesiólogo?</h3>
-      <p>Para la evaluación inicial no. Para iniciar el tratamiento sí: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Recibes boleta de honorarios después de cada sesión y el reembolso depende de la cobertura de tu plan; el paso a paso está en nuestra <a href="/blog/reembolso-isapre-kinesiologia">guía de reembolso</a>.</p>
+      <p>Sí, siempre. La evaluación inicial es gratis, pero la hacemos solo con orden médica de kinesiología, igual que el tratamiento: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Recibes boleta de honorarios después de cada sesión y el reembolso depende de la cobertura de tu plan; el paso a paso está en nuestra <a href="/blog/reembolso-isapre-kinesiologia">guía de reembolso</a>.</p>
       <h3>¿Atienden en mi comuna?</h3>
       <p>Atendemos a domicilio en Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba, Santiago Centro y Chicureo.</p>
 
@@ -2847,7 +2847,7 @@ export const blogPosts = [
 <h3>¿Sirve un plano de relajación para el cuello?</h3>
 <p>El plano lo indica el dentista y protege los dientes. Puede ayudar, pero no reemplaza el trabajo sobre la musculatura y los hábitos.</p>
 <h3>¿Necesito orden médica?</h3>
-<p>Para la evaluación inicial no. Para iniciar el tratamiento sí: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Lo que te devuelvan depende de la cobertura de tu plan.</p>
+<p>Sí, siempre. La evaluación inicial es gratis, pero la hacemos solo con orden médica de kinesiología, igual que el tratamiento: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso. Lo que te devuelvan depende de la cobertura de tu plan.</p>
 
 <p>¿Dolor de cuello que vuelve una y otra vez? Conoce nuestro servicio de <a href="/servicios/traumatologica">kinesiología traumatológica a domicilio</a> o <a href="https://wa.me/${WHATSAPP}?text=Hola%2C%20tengo%20dolor%20de%20cuello%20y%20quiero%20una%20evaluaci%C3%B3n%20a%20domicilio">escríbenos por WhatsApp</a> para agendar la evaluación gratuita en tu casa.</p>`
   },

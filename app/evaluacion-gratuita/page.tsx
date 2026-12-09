@@ -89,7 +89,7 @@ const PREGUNTAS = [
     },
     {
         q: "¿Hace falta orden médica?",
-        a: "Para la evaluación no. Para el tratamiento sí, y también la piden las isapres para reembolsar.",
+        a: "Sí, siempre. La evaluación es gratis, pero la hacemos solo con orden médica de kinesiología; también la piden las isapres para reembolsar.",
     },
     {
         q: "¿En qué comunas atienden?",

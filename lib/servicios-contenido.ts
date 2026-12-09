@@ -139,7 +139,7 @@ export const serviciosContenido: Record<string, ContenidoServicio> = {
             },
             {
                 q: '¿Necesito orden médica para empezar?',
-                a: 'Para la evaluación inicial no es necesaria. Para iniciar el tratamiento sí: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y tu Isapre o seguro complementario habitualmente también te la pide para reembolsar.',
+                a: 'Sí, siempre. La evaluación inicial es gratis, pero la hacemos solo con orden médica de kinesiología, igual que el tratamiento: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y tu Isapre o seguro complementario habitualmente también te la pide para reembolsar.',
             },
             {
                 q: '¿Cuántas sesiones se necesitan?',

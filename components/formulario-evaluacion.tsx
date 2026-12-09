@@ -310,7 +310,7 @@ export function FormularioEvaluacion() {
                         Pedir mi evaluación gratuita
                     </button>
                     <p className="text-xs text-slate-500 text-center">
-                        Te escribimos por WhatsApp para coordinar. La evaluación no necesita orden médica; el tratamiento sí.
+                        Te escribimos por WhatsApp para coordinar. La evaluación es gratis, pero siempre necesitamos la orden médica de kinesiología.
                     </p>
                 </>
             )}

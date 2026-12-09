@@ -118,7 +118,7 @@ const faqSchema = {
       name: "¿Necesito orden médica para pedir kinesiólogo a domicilio?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Para la evaluación inicial no necesitas orden médica. Para iniciar el tratamiento sí: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso.",
+        text: "Sí, siempre. La evaluación inicial es gratis, pero la hacemos solo con orden médica de kinesiología, igual que el tratamiento: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso.",
       },
     },
     {
@@ -227,7 +227,7 @@ const faqs = [
   {
     question: "¿Necesito orden médica para pedir kinesiólogo a domicilio?",
     answer:
-      "Para la evaluación inicial no necesitas orden médica. Para iniciar el tratamiento sí: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso.",
+      "Sí, siempre. La evaluación inicial es gratis, pero la hacemos solo con orden médica de kinesiología, igual que el tratamiento: el reglamento de la profesión (Decreto 1.082 de 1958, artículo 3) dice que el kinesiólogo aplica sus terapias por indicación y orden médica escrita, y esa orden es también la que habitualmente te pide tu Isapre o seguro complementario para el reembolso.",
   },
   {
     question: "¿La evaluación inicial realmente es gratis?",
