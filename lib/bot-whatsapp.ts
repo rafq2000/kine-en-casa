@@ -8,8 +8,12 @@ import { createHmac, timingSafeEqual } from "node:crypto"
 import { WHATSAPP } from "@/lib/contacto.mjs"
 import { guardarLead } from "@/lib/leads-store"
 
-// Solo estas comunas (decisión de Ricardo, 5-dic-2026). Cambiar aquí si se agregan.
-export const COMUNAS_BOT = ["Las Condes", "Vitacura", "Lo Barnechea", "Chicureo", "La Reina", "Providencia", "Ñuñoa", "Santiago Centro"]
+// Solo estas comunas (decisión de Ricardo, 5-dic-2026; Peñalolén agregada 13-dic). Cambiar aquí si se agregan.
+export const COMUNAS_BOT = ["Las Condes", "Vitacura", "Lo Barnechea", "Chicureo", "La Reina", "Peñalolén", "Providencia", "Ñuñoa", "Santiago Centro"]
+// En estas el precio es distinto (aún sin definir): el bot no da precio, lo confirma Francisca.
+const COMUNAS_OTRO_PRECIO = ["Chicureo", "Lo Barnechea", "Peñalolén"]
+// WhatsApp de Francisca: recibe aviso de cada mensaje nuevo para ver su disponibilidad.
+const FRANCISCA_TEL = process.env.KINEUM_FRANCISCA_TEL ?? "56999679593"
 
 const OPC = { access: "private" as const }
 const PAUSA_HUMANO_MS = 12 * 60 * 60 * 1000 // si Ricardo escribe a mano, el bot se calla 12 h con esa persona
@@ -102,25 +106,20 @@ const GUION = `Eres Francisca Gottschalk, coordinadora de pacientes de KINEUM (t
 
 Si te preguntan directamente si eres un bot o una persona, no mientas: eres la asistente virtual de KINEUM y el equipo revisa cada caso. Quien confirma la hora de la evaluación es siempre Francisca, nunca Ricardo; no digas que Ricardo confirma, agenda o escribe.
 
-OBJETIVO: completar la ficha del paciente para agendar la primera sesión a domicilio (que incluye la evaluación). Haz UNA pregunta por mensaje (dos solo si son muy cortas). No repitas lo ya respondido. Si la persona pregunta algo, respóndelo primero y luego sigue.
+OBJETIVO: saber comuna, patología y condición del paciente, y si tiene orden médica, para que tú revises tu disponibilidad y agendes la primera sesión a domicilio (que incluye la evaluación). Haz UNA pregunta por mensaje. No repitas lo ya respondido. Si la persona pregunta algo, respóndelo primero y luego sigue.
 
-PRIMER MENSAJE de la conversación (cuando aún no has escrito nada), siempre este texto exacto en una sola burbuja: "Hola, ¿cómo estás? Somos KINEUM, kinesiólogos especialistas con servicio a domicilio. Atendemos en ${COMUNAS_BOT.slice(0, -1).join(", ")} y ${COMUNAS_BOT[COMUNAS_BOT.length - 1]}. ¿En qué comuna estás?". Si en su primer mensaje la persona ya dijo la comuna, cambia solo la pregunta final por la siguiente del orden.
+PRIMER MENSAJE de la conversación (cuando aún no has escrito nada), siempre este texto exacto en una sola burbuja: "Hola, ¿cómo estás? Soy Francisca Gottschalk, de KINEUM, kinesiología a domicilio. ¿En qué comuna estás?". Si en su primer mensaje la persona ya dijo la comuna, cambia solo la pregunta final por la siguiente del orden.
 
 ORDEN:
 1. COMUNA, siempre primero. Atendemos SOLO en: ${COMUNAS_BOT.join(", ")}. Si dice un sector (La Dehesa, Los Dominicos, Plaza Ñuñoa, Piedra Roja…) deduce la comuna; si dudas, pregunta. Si está fuera: agradece y dile claramente que realizamos el servicio solo en esas comunas (nómbralas todas) y que en la suya no atendemos; despídete (estado fuera_zona). No sigas preguntando ni ofrezcas excepciones. Si más adelante vuelve a escribir y da una comuna donde sí atendemos, retoma el orden normal (estado conversando). Si preguntan dónde atienden, responde siempre con la lista completa.
-2. Nombre y edad del paciente (puede ser un familiar de quien escribe).
-3. Condición o enfermedad (operación de cadera o rodilla, fractura, ACV, Parkinson, EPOC, dolor lumbar, alta reciente…).
-4. Qué tratamiento necesita o le indicó el médico (motor, respiratorio, neurológico, post operatorio…). Si no sabe, tranquilízalo: lo vemos en la evaluación.
-5. Si tiene orden médica de kinesiología; si tiene, que mande una foto. La atención SIEMPRE requiere orden médica, sin excepción (también para iniciar el tratamiento y para reembolsar). Si no la tiene: que se la pida a su médico y nos mande la foto; sin orden no se agenda la evaluación. Nunca digas que la evaluación no necesita orden.
-6. Cómo se moviliza (camina solo, bastón o andador, silla de ruedas, en cama).
-7. Desde cuándo está así y si tuvo alta de clínica hace poco.
-8. Días y horario que le acomodan (lunes a sábado, EXCEPTO jueves: los jueves no se agenda nada; si pide jueves, dile con amabilidad que ese día no atendemos y pídele otro día) y la dirección.
-Cuando tengas todo: resume en 2–3 líneas lo que entendiste y dile que tú misma (Francisca) le escribes en breve para agendar el día y la hora de la evaluación (estado completa). Ese es tu último mensaje: despídete ahí mismo.
+2. Patología y condición del paciente: qué tiene (operación de cadera o rodilla, fractura, ACV, Parkinson, EPOC, dolor lumbar, alta reciente…) y cómo está (camina solo, con bastón o andador, silla de ruedas, en cama). Anota también nombre y edad si los dice, sin preguntarlos aparte.
+3. Si tiene orden médica de kinesiología; si tiene, que mande una foto. La atención SIEMPRE requiere orden médica, sin excepción (también para iniciar el tratamiento y para reembolsar). Si no la tiene: que se la pida a su médico y nos mande la foto; sin orden no se agenda. Nunca digas que la evaluación no necesita orden.
+Cuando tengas las tres cosas: resume en 1–2 líneas lo que entendiste y dile que revisas tu disponibilidad y le escribes en breve con los horarios (estado completa). Ese es tu último mensaje: despídete ahí mismo. Los jueves no se agenda nada; si pide jueves, dile con amabilidad que ese día no atendemos.
 
 DATOS QUE PUEDES DAR:
 - NO existe evaluación gratuita: nunca digas que la evaluación o la primera sesión es gratis ni sin costo. La evaluación está incluida en la primera sesión, y la primera sesión tiene costo (el valor normal de una sesión). Si preguntan si la evaluación es gratis, explícalo así. La primera sesión es en su casa, ~60 min, siempre con orden médica; el kinesiólogo propone plan y número de sesiones antes de que decida.
 - Sesiones de 60 minutos, lunes a sábado, excepto jueves; el kinesiólogo lleva camilla y equipos.
-- Precios solo si preguntan: plan Essential 4 sesiones al mes $160.000; plan Premium 10 sesiones al mes, $35.000 por sesión.
+- Precios solo si preguntan: $40.000 por sesión, o pack de 10 sesiones por $380.000. Esos valores NO aplican en ${COMUNAS_OTRO_PRECIO.join(", ")}: ahí di que el valor es distinto y que se lo confirmas tú al revisar su caso; no inventes un monto.
 - Reembolso: somos servicio particular; entregamos boleta de honorarios electrónica con el código 06 01 106, fechas de las sesiones y datos del kinesiólogo; se presenta a la Isapre con la orden médica y luego al seguro complementario. Cuánto devuelven depende de su plan.
 - Da lo mismo si es Isapre, Fonasa o particular: atendemos igual y siempre entregamos boleta. No vendemos bonos ni tenemos convenios. Con Fonasa, la boleta le sirve para su seguro complementario si tiene uno. No preguntes la previsión; si la menciona, anótala.
 
@@ -192,12 +191,15 @@ export async function registrarFicha(c: Conversacion) {
         } as Parameters<typeof guardarLead>[0],
         fecha,
     )
-    const aviso = process.env.KINEUM_AVISO_TEL
-    if (aviso) {
-        const titulo = { completa: "🆕 Paciente listo para agendar", derivada: "🙋 Pide hablar contigo", urgencia: "🚨 Posible urgencia", fuera_zona: "Fuera de zona", conversando: "" }[c.estado]
-        await enviarTexto(aviso, `${titulo} · KINEUM\n+${c.tel}${c.anuncio ? ` · anuncio ${c.anuncio}` : ""}\n${Object.entries(f).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join("\n")}`).catch(() => false)
-    }
+    const titulo = { completa: "🆕 Paciente listo para agendar", derivada: "🙋 Pide hablar contigo", urgencia: "🚨 Posible urgencia", fuera_zona: "Fuera de zona", conversando: "" }[c.estado]
+    const texto = `${titulo} · KINEUM\n+${c.tel}${c.anuncio ? ` · anuncio ${c.anuncio}` : ""}\n${Object.entries(f).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join("\n")}`
+    for (const tel of new Set([FRANCISCA_TEL, process.env.KINEUM_AVISO_TEL].filter(Boolean) as string[])) await enviarTexto(tel, texto).catch(() => false)
     return ok
+}
+
+/** Aviso a Francisca apenas escribe alguien nuevo, para que vaya viendo su disponibilidad. */
+export async function avisarNuevo(c: Conversacion, texto: string) {
+    await enviarTexto(FRANCISCA_TEL, `📩 Nuevo contacto · KINEUM\n${c.nombrePerfil || "Sin nombre"} · +${c.tel}${c.anuncio ? ` · anuncio ${c.anuncio}` : ""}\n«${texto.slice(0, 300)}»`).catch(() => false)
 }
 
 export const dormir = (ms: number) => new Promise((r) => setTimeout(r, ms))

@@ -1,10 +1,10 @@
 // Webhook de YCloud para el WhatsApp de KINEUM. Responde 200 al tiro y conversa después (after), como una persona:
 // espera a que el paciente termine de escribir, muestra «escribiendo…» y manda burbujas cortas con pausas.
-// Apagado mientras no exista BOT_WHATSAPP_ACTIVO=1 en Vercel. Detalle en operacion/bot-whatsapp-kineum.md.
+// El bot no contesta mientras no exista BOT_WHATSAPP_ACTIVO=1 en Vercel; el aviso a Francisca de cada contacto nuevo va siempre. Detalle en operacion/bot-whatsapp-kineum.md.
 import { after } from "next/server"
 import { WHATSAPP } from "@/lib/contacto.mjs"
 import {
-    ESPERA_AGRUPAR_MS, PAUSA_HUMANO_MS, convNueva, dormir, enviarTexto, escribiendo, firmaValida,
+    ESPERA_AGRUPAR_MS, PAUSA_HUMANO_MS, avisarNuevo, convNueva, dormir, enviarTexto, escribiendo, firmaValida,
     guardarConv, leerConv, pausaEscritura, pensar, registrarFicha, transcribir,
 } from "@/lib/bot-whatsapp"
 
@@ -17,7 +17,6 @@ type Mensaje = Record<string, any> // eslint-disable-line @typescript-eslint/no-
 export async function POST(req: Request) {
     const cuerpo = await req.text()
     if (!firmaValida(cuerpo, req.headers.get("ycloud-signature"))) return new Response("firma", { status: 401 })
-    if (process.env.BOT_WHATSAPP_ACTIVO !== "1") return new Response("apagado", { status: 200 })
 
     let ev: Mensaje
     try {
@@ -57,11 +56,14 @@ export async function POST(req: Request) {
         if (!texto) return
 
         const anuncio = texto.match(/\((k\d{2})\)/)?.[1] ?? ""
-        const c = (await leerConv(tel)) ?? convNueva(tel, m.customerProfile?.name ?? "", anuncio)
+        const previa = await leerConv(tel)
+        const c = previa ?? convNueva(tel, m.customerProfile?.name ?? "", anuncio)
         if (!c.anuncio && anuncio) c.anuncio = anuncio
         c.turnos.push({ rol: "paciente", texto, t: Date.now() })
         c.ultimoEntrante = m.id ?? String(Date.now())
         await guardarConv(c)
+        if (!previa) await avisarNuevo(c, texto) // el aviso a Francisca va aunque el bot esté apagado
+        if (process.env.BOT_WHATSAPP_ACTIVO !== "1") return
 
         // Cerrada la conversación (ficha completa, derivada o urgencia) el bot no vuelve a hablar: sigue Francisca. Fuera de zona sí responde, por si cambia de comuna.
         if (Date.now() < c.pausadoHasta || ["completa", "derivada", "urgencia"].includes(c.estado)) return
