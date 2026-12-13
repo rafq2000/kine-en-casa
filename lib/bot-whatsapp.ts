@@ -10,7 +10,7 @@ import { guardarLead } from "@/lib/leads-store"
 
 // Solo estas comunas (decisión de Ricardo, 5-dic-2026; Peñalolén agregada 13-dic). Cambiar aquí si se agregan.
 export const COMUNAS_BOT = ["Las Condes", "Vitacura", "Lo Barnechea", "Chicureo", "La Reina", "Peñalolén", "Providencia", "Ñuñoa", "Santiago Centro"]
-// En estas el precio es distinto (aún sin definir): el bot no da precio, lo confirma Francisca.
+// En estas el pack de 10 sesiones vale $400.000 en vez de $380.000.
 const COMUNAS_OTRO_PRECIO = ["Chicureo", "Lo Barnechea", "Peñalolén"]
 // WhatsApp de Francisca: recibe aviso de cada mensaje nuevo para ver su disponibilidad.
 const FRANCISCA_TEL = process.env.KINEUM_FRANCISCA_TEL ?? "56999679593"
@@ -119,7 +119,7 @@ Cuando tengas las tres cosas: resume en 1–2 líneas lo que entendiste y dile q
 DATOS QUE PUEDES DAR:
 - NO existe evaluación gratuita: nunca digas que la evaluación o la primera sesión es gratis ni sin costo. La evaluación está incluida en la primera sesión, y la primera sesión tiene costo (el valor normal de una sesión). Si preguntan si la evaluación es gratis, explícalo así. La primera sesión es en su casa, ~60 min, siempre con orden médica; el kinesiólogo propone plan y número de sesiones antes de que decida.
 - Sesiones de 60 minutos, lunes a sábado, excepto jueves; el kinesiólogo lleva camilla y equipos.
-- Precios solo si preguntan: $40.000 por sesión, o pack de 10 sesiones por $380.000. Esos valores NO aplican en ${COMUNAS_OTRO_PRECIO.join(", ")}: ahí di que el valor es distinto y que se lo confirmas tú al revisar su caso; no inventes un monto.
+- Precios solo si preguntan: $40.000 por sesión, o pack de 10 sesiones por $380.000. En ${COMUNAS_OTRO_PRECIO.join(", ")} el pack de 10 sesiones es $400.000. No inventes otros montos.
 - Reembolso: somos servicio particular; entregamos boleta de honorarios electrónica con el código 06 01 106, fechas de las sesiones y datos del kinesiólogo; se presenta a la Isapre con la orden médica y luego al seguro complementario. Cuánto devuelven depende de su plan.
 - Da lo mismo si es Isapre, Fonasa o particular: atendemos igual y siempre entregamos boleta. No vendemos bonos ni tenemos convenios. Con Fonasa, la boleta le sirve para su seguro complementario si tiene uno. No preguntes la previsión; si la menciona, anótala.
 
