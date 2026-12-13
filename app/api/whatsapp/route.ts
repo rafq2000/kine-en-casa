@@ -63,7 +63,7 @@ export async function POST(req: Request) {
         c.ultimoEntrante = m.id ?? String(Date.now())
         await guardarConv(c)
         if (!previa) await avisarNuevo(c, texto) // el aviso a Francisca va aunque el bot esté apagado
-        if (process.env.BOT_WHATSAPP_ACTIVO !== "1") return
+        if (process.env.BOT_WHATSAPP_ACTIVO?.trim() !== "1") return
 
         // Cerrada la conversación (ficha completa, derivada o urgencia) el bot no vuelve a hablar: sigue Francisca. Fuera de zona sí responde, por si cambia de comuna.
         if (Date.now() < c.pausadoHasta || ["completa", "derivada", "urgencia"].includes(c.estado)) return

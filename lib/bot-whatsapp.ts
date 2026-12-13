@@ -154,7 +154,7 @@ export async function pensar(c: Conversacion): Promise<Respuesta | null> {
                 headers: { "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
                 body: JSON.stringify({ model: process.env.BOT_MODELO ?? "claude-haiku-5-5", max_tokens: 700, system: `${GUION}\n\n${contexto}`, messages: msgs }),
             })
-            if (!r.ok) return null
+            if (!r.ok) { console.error("bot IA", r.status, (await r.text()).slice(0, 300)); return null }
             texto = ((await r.json()) as { content: { text?: string }[] }).content.map((b) => b.text ?? "").join("")
         } else if (process.env.OPENAI_API_KEY) {
             const r = await fetch("https://api.openai.com/v1/chat/completions", {
@@ -162,13 +162,14 @@ export async function pensar(c: Conversacion): Promise<Respuesta | null> {
                 headers: { Authorization: `Bearer ${process.env.OPENAI_API_KEY}`, "content-type": "application/json" },
                 body: JSON.stringify({ model: process.env.BOT_MODELO ?? "gpt-4o-mini", response_format: { type: "json_object" }, messages: [{ role: "system", content: `${GUION}\n\n${contexto}` }, ...msgs] }),
             })
-            if (!r.ok) return null
+            if (!r.ok) { console.error("bot IA", r.status, (await r.text()).slice(0, 300)); return null }
             texto = ((await r.json()) as { choices: { message: { content: string } }[] }).choices[0].message.content
         } else return null
         const j = JSON.parse(texto.slice(texto.indexOf("{"), texto.lastIndexOf("}") + 1)) as Respuesta
         if (!Array.isArray(j.mensajes) || !j.mensajes.length) return null
         return { mensajes: j.mensajes.filter((m) => typeof m === "string" && m.trim()).slice(0, 2), ficha: j.ficha ?? {}, estado: j.estado ?? "conversando" }
-    } catch {
+    } catch (e) {
+        console.error("bot IA", e)
         return null
     }
 }
