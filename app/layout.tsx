@@ -79,7 +79,7 @@ const localBusinessSchema = {
   name: "KINEUM",
   legalName: "Kineum SpA",
   description:
-    "Kinesiología a domicilio en 8 comunas del sector oriente y centro de Santiago y en Chicureo. Evaluación inicial gratuita, sesiones de 60 minutos y boleta para tu Isapre.",
+    "Kinesiología a domicilio en 9 comunas del sector oriente y centro de Santiago y en Chicureo. Evaluación inicial gratuita, sesiones de 60 minutos y boleta para tu Isapre.",
   url: siteUrl,
   telephone: `${TEL}`,
   // email: contacto@kineum.cl no recibe correo (el dominio no tiene MX, 7-oct-2026); vuelve cuando funcione
@@ -96,7 +96,7 @@ const localBusinessSchema = {
     addressRegion: "Región Metropolitana",
     addressCountry: "CL",
   },
-  // Solo las zonas atendidas (8 comunas y Chicureo)
+  // Solo las zonas atendidas (9 comunas y Chicureo)
   areaServed: comunas.map((c) => ({
     "@type": c.comunaOficial ? "Place" : "City",
     name: c.nombre,

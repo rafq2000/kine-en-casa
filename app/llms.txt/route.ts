@@ -53,7 +53,7 @@ export function GET() {
 
     const txt = `# KINEUM — Kinesiología a domicilio en el sector oriente y centro de Santiago (Chile)
 
-> KINEUM atiende kinesiología y rehabilitación en el domicilio del paciente en 8 comunas del sector oriente y centro de Santiago de Chile (Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Lo Barnechea, Huechuraba y Santiago Centro) y en Chicureo, sector de la comuna de Colina. Es un servicio PARTICULAR: se paga directo y se emite boleta de honorarios electrónica, que el paciente puede presentar a reembolso en su Isapre o en su seguro complementario según la cobertura de su plan. No emite bonos de ningún sistema previsional ni tiene convenio con isapres, clínicas u hospitales.
+> KINEUM atiende kinesiología y rehabilitación en el domicilio del paciente en 9 comunas del sector oriente y centro de Santiago de Chile (Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Peñalolén, Lo Barnechea, Huechuraba y Santiago Centro) y en Chicureo, sector de la comuna de Colina. Es un servicio PARTICULAR: se paga directo y se emite boleta de honorarios electrónica, que el paciente puede presentar a reembolso en su Isapre o en su seguro complementario según la cobertura de su plan. No emite bonos de ningún sistema previsional ni tiene convenio con isapres, clínicas u hospitales.
 
 ## Contacto
 - Sitio: ${SITIO}

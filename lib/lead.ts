@@ -7,6 +7,7 @@ export const ZONAS = [
     "Lo Barnechea",
     "Providencia",
     "La Reina",
+    "Peñalolén",
     "Ñuñoa",
     "Chicureo",
     "Santiago Centro",

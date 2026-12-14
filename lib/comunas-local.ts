@@ -584,6 +584,125 @@ export const comunasLocal: Record<string, ComunaLocal> = {
             }
         ]
     },
+    "penalolen": {
+        "centrosSalud": [
+            {
+                "nombre": "Hospital Santiago Oriente Dr. Luis Tisné Brousse",
+                "tipo": "hospital público",
+                "nota": "Urgencia hospitalaria 24 h para adultos, en Av. Las Torres"
+            },
+            {
+                "nombre": "SAR Carol Urzúa",
+                "tipo": "servicio de urgencia primaria (SAPU/SAR)",
+                "nota": "Urgencia primaria con atención infantil; días hábiles de tarde-noche, 24 h fines de semana y festivos"
+            },
+            {
+                "nombre": "SAPU La Faena",
+                "tipo": "servicio de urgencia primaria (SAPU/SAR)",
+                "nota": "Urgencia primaria con atención infantil; días hábiles de tarde-noche, 24 h fines de semana y festivos"
+            },
+            {
+                "nombre": "SAPU Lo Hermida",
+                "tipo": "servicio de urgencia primaria (SAPU/SAR)",
+                "nota": "Urgencia primaria con atención infantil; días hábiles de tarde-noche, 24 h fines de semana y festivos"
+            },
+            {
+                "nombre": "SAPU San Luis",
+                "tipo": "servicio de urgencia primaria (SAPU/SAR)",
+                "nota": "Urgencia primaria con atención infantil; días hábiles de tarde-noche, 24 h fines de semana y festivos"
+            }
+        ],
+        "hub": {
+            "h2": "Kinesiología a domicilio en Peñalolén: de la villa a la ladera",
+            "parrafos": [
+                "Peñalolén sube hacia la precordillera oriente, y eso se nota en la rehabilitación. En Peñalolén Alto y en los faldeos, las calles con pendiente hacen que salir a caminar después de una lesión o una operación cueste más de lo que parece. Por eso adaptamos los ejercicios al espacio que tienes: el pasillo de una casa en Lo Hermida, el living de un condominio en ladera o el patio de una villa en San Luis o La Faena.",
+                "En los blocks de pocos pisos sin ascensor, la escalera pasa a ser parte del tratamiento. Si el alta es reciente o se trata de un adulto mayor, practicamos subir y bajar con seguridad antes de exigirlo a diario, y evaluamos si conviene hacer las primeras sesiones sin salir del departamento.",
+                "La kinesiología no reemplaza la atención médica: ante una emergencia médica, llama al SAMU 131. La urgencia hospitalaria 24 horas de la comuna, para adultos, está en el Hospital Santiago Oriente, en Av. Las Torres; los SAPU y el SAR municipales, que atienden niños, funcionan de tarde-noche en días hábiles y 24 horas los fines de semana y festivos. La Municipalidad además tiene el 1461, su número de emergencias comunal, las 24 horas. Si vienes saliendo de alta de un centro cercano, ten a mano tu epicrisis y las indicaciones médicas para la evaluación inicial: las seguimos, aunque no tenemos convenio con ningún centro."
+            ],
+            "faqs": [
+                {
+                    "q": "¿Cobran más por subir a Peñalolén Alto o a la Comunidad Ecológica?",
+                    "a": "No, el valor es el mismo en toda la comuna."
+                },
+                {
+                    "q": "¿Qué es el 1461 de Peñalolén?",
+                    "a": "Es el número de emergencias comunal de la Municipalidad, que funciona las 24 horas. Ante una emergencia médica, llama al SAMU 131."
+                }
+            ]
+        },
+        "especialidades": [
+            {
+                "slug": "kinesiologia-geriatrica",
+                "introLocal": "Para un adulto mayor en Peñalolén, salir de la casa muchas veces empieza con una cuesta. En Peñalolén Alto y en los faldeos cordilleranos, la calle con pendiente frente a la puerta puede ser el motivo por el que alguien deja de salir, y quedarse adentro suele acelerar la pérdida de fuerza y equilibrio. La kinesiología geriátrica a domicilio parte justamente ahí: evaluamos cómo camina tu familiar en su propio entorno y trabajamos fuerza de piernas, equilibrio y marcha con metas concretas, como volver a llegar a la esquina con apoyo. En las casas de uno o dos pisos de Lo Hermida, San Luis o La Faena revisamos escalones de entrada, patios con desniveles y el baño; en los blocks sin ascensor, la escalera se entrena paso a paso y con pasamanos. Si hay una caída con golpe en la cabeza, dolor intenso o no puede apoyar una pierna, llama primero al SAMU 131: la sesión puede esperar.",
+                "faqsLocales": [
+                    {
+                        "q": "Mi mamá vive en Peñalolén Alto y dejó de salir por la subida. ¿Sirve atenderla en la casa?",
+                        "a": "Sí. Primero trabajamos dentro de la casa fuerza, equilibrio y marcha. Cuando el kinesiólogo lo considera seguro, practicamos tramos cortos de la calle con pendiente, acompañada y con pausas. El ritmo de avance depende de cada persona y no se puede garantizar un plazo."
+                    },
+                    {
+                        "q": "Mi papá vive en un segundo piso de un block sin ascensor. ¿Pueden ayudarlo con la escalera?",
+                        "a": "Sí. En la evaluación inicial vemos la escalera y definimos si conviene entrenarla desde el comienzo o ganar fuerza antes dentro del departamento. Si ha tenido mareos o caídas recientes, conviene que también lo evalúe su médico."
+                    }
+                ]
+            },
+            {
+                "slug": "rehabilitacion-postquirurgica",
+                "introLocal": "Volver a casa después de una operación en Peñalolén suele significar enfrentarse a algo que en el hospital no estaba: la escalera del block, el desnivel de la entrada o la calle en subida hasta el auto. Con la rehabilitación postquirúrgica a domicilio te evitas justamente esos traslados en las primeras semanas, cuando cada salida cuesta y un mal paso pesa más. Si te dieron de alta en el Hospital Santiago Oriente o en otro centro, tu kinesiólogo trabaja con la epicrisis y las indicaciones de tu cirujano: cargas permitidas, rangos de movimiento y fechas de control. KINEUM no tiene convenio con ningún centro, así que eres tú quien nos comparte esa información en la evaluación inicial. En condominios en ladera y casas de dos pisos definimos por dónde moverte con seguridad y si conviene dormir en el primer piso los primeros días. Fiebre, una herida que supura, dolor que aumenta o una pierna hinchada son motivo para consultar a tu médico o ir a urgencia antes de seguir.",
+                "faqsLocales": [
+                    {
+                        "q": "Me operaron de una pierna y vivo en un block sin ascensor. ¿Cómo se practica la escalera en las sesiones?",
+                        "a": "Primero ganamos control y confianza dentro del departamento con la ayuda técnica que te indicaron. Cuando tu cirujano lo permite, practicamos la escalera con pasamanos y la regla habitual: al subir va primero la pierna sana y al bajar, la operada, junto al bastón o las muletas si los usas. Si aparece mareo o un dolor que aumenta, se detiene y se reevalúa."
+                    },
+                    {
+                        "q": "Vivo en un condominio en ladera y el auto queda abajo. ¿Cómo llego a los controles con el cirujano los primeros días?",
+                        "a": "En la evaluación revisamos el camino desde tu puerta hasta el auto y practicamos el tramo con pendiente y la forma de subir y bajar del vehículo según tu cirugía. Si todavía no es seguro hacerlo solo, conviene organizar ayuda de alguien de tu familia y comentarlo con tu cirujano."
+                    }
+                ]
+            },
+            {
+                "slug": "kinesiologia-respiratoria",
+                "introLocal": "En kinesiología respiratoria, lo más útil que podemos dejarte en Peñalolén, además de las sesiones, es un plan claro para cuando algo no anda bien. A domicilio trabajamos técnicas de respiración, manejo de secreciones y tolerancia al esfuerzo en adultos y niños, según indicación médica, sin sacar a la calle a quien respira con dificultad. Conviene saber a dónde ir: los SAPU La Faena, Lo Hermida y San Luis y el SAR Carol Urzúa atienden niños, pero en días hábiles funcionan de tarde-noche; fines de semana y festivos, las 24 horas. Si un niño empeora cuando están cerrados, llama al SAMU 131. Para adultos, la urgencia hospitalaria 24 horas de la comuna es el Hospital Santiago Oriente, en Av. Las Torres. Costillas que se hunden al respirar, labios morados, respiración muy rápida o decaimiento marcado son motivo para llamar al SAMU 131 sin esperar la sesión. En los sectores altos, donde la pendiente exige más a quien tiene poca capacidad pulmonar, la vuelta a caminar afuera se gradúa con pausas planificadas.",
+                "faqsLocales": [
+                    {
+                        "q": "Si mi hijo tiene una crisis respiratoria un martes en la madrugada, ¿a dónde lo llevo en Peñalolén?",
+                        "a": "En la madrugada de un día hábil, los SAPU y el SAR de la comuna suelen estar cerrados, y el Hospital Santiago Oriente no figura como urgencia pediátrica. Si tu hijo respira con dificultad, llama al SAMU 131: te orientan y, si hace falta, lo trasladan. Conviene confirmar antes con la Municipalidad (1461) el horario vigente de los SAPU. La kinesiología respiratoria no reemplaza la urgencia."
+                    },
+                    {
+                        "q": "Mi abuelo vive en la parte alta de Peñalolén y se ahoga subiendo la calle. ¿Le sirve la kinesiología respiratoria?",
+                        "a": "Puede ayudar, con indicación de su médico. En casa trabajamos la respiración y la resistencia al esfuerzo y, cuando es seguro, tramos cortos de calle con pendiente. Si la falta de aire aparece en reposo o empeora de golpe, corresponde ir a urgencia o llamar al SAMU 131."
+                    }
+                ]
+            },
+            {
+                "slug": "rehabilitacion-neurologica",
+                "introLocal": "Después de un ACV, o con una enfermedad como el Parkinson, la rehabilitación neurológica a domicilio suele rendir más porque se practica donde la persona vive, y en Peñalolén ese lugar cambia mucho de una casa a otra. En una villa de Lo Hermida o San Luis trabajamos los traslados dentro de la casa, el paso por puertas angostas y el escalón de entrada. En un condominio en ladera, las rampas y desniveles exteriores. En un block sin ascensor, evaluamos si la escalera es viable o si por ahora conviene ejercitar dentro del departamento. Incorporamos a la familia o al cuidador en las sesiones para que las transferencias y la marcha asistida se hagan igual el resto de la semana. Los avances suelen ser graduales y dependen del diagnóstico y del tiempo de evolución. Si aparecen síntomas nuevos, como pérdida súbita de fuerza, la cara desviada o dificultad para hablar, llama de inmediato al SAMU 131: puede ser un nuevo ACV y ninguna sesión debe retrasar esa atención.",
+                "faqsLocales": [
+                    {
+                        "q": "Mi papá tuvo un ACV y salir de la casa en Peñalolén Alto es muy difícil para él. ¿Cómo empiezan las sesiones?",
+                        "a": "Con una evaluación inicial en la casa. Partimos por lo de adentro: pasar de la cama a la silla, ir al baño y caminar con ayuda. La salida a la calle con pendiente se deja para cuando haya equilibrio suficiente, siempre acompañado. Conviene tener a mano las indicaciones de su neurólogo o fisiatra."
+                    },
+                    {
+                        "q": "¿Nos enseñan a la familia a ayudarlo en la escalera del block?",
+                        "a": "Sí, cuando es seguro hacerlo. Practicamos la técnica con el cuidador presente. Si la escalera todavía no es segura para él, te lo decimos con claridad y lo conversamos con su médico tratante."
+                    }
+                ]
+            },
+            {
+                "slug": "kinesiologia-traumatologica",
+                "introLocal": "Un esguince de tobillo o una lesión de rodilla se sienten distinto en Peñalolén Alto que en terreno plano: bajar una calle con pendiente carga más la articulación y exige más control que subirla. En kinesiología traumatológica a domicilio tomamos eso en cuenta para decidir cuándo vuelves a caminar por las calles en pendiente de los sectores altos o a retomar el trote. Mientras tanto, trabajamos en tu casa o departamento con ejercicios de fuerza, movilidad y equilibrio que no necesitan gimnasio. Si vives en un block sin ascensor, la escalera se incorpora como ejercicio graduado y no como una prueba diaria que agrava la lesión; en una casa de dos pisos, ensayamos la escalera interior con la técnica que corresponde. Si la lesión es reciente y hay deformidad, no puedes apoyar o el dolor es intenso, primero hay que descartar una fractura en un servicio de urgencia; si es un niño y los SAPU están cerrados, o no sabes a dónde ir, llama al SAMU 131.",
+                "faqsLocales": [
+                    {
+                        "q": "Me torcí el tobillo y vivo en una calle en subida. ¿Cuándo puedo volver a caminar por el barrio?",
+                        "a": "Depende de la lesión. Habitualmente se avanza de caminar en plano dentro de la casa a tramos cortos con pendiente, y la bajada se deja para después porque exige más control. Tu kinesiólogo lo va definiendo con pruebas simples en cada sesión, sin plazos garantizados."
+                    },
+                    {
+                        "q": "Vivo en un block sin ascensor y tengo una lesión de rodilla. ¿Cómo hago las primeras semanas?",
+                        "a": "Según la lesión y las indicaciones de tu médico, al comienzo suele convenir reducir las subidas y bajadas innecesarias, agrupar las salidas y usar siempre el pasamanos. En las sesiones practicamos la escalera con una técnica que cuida la rodilla y sumamos carga a medida que responde. Si la rodilla se hincha mucho, se bloquea o cede, consulta a tu médico."
+                    }
+                ]
+            }
+        ]
+    },
     "lo-barnechea": {
         "centrosSalud": [
             {

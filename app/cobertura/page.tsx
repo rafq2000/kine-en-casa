@@ -12,9 +12,9 @@ import { PRIMERA_VISITA_TEXTO } from "@/lib/negocio"
 const URL = "https://kineum.cl/cobertura"
 
 export const metadata: Metadata = {
-    title: "Cobertura KINEUM: Kinesiología en 8 Comunas y Chicureo",
+    title: "Cobertura KINEUM: Kinesiología en 9 Comunas y Chicureo",
     description:
-        "KINEUM atiende a domicilio en Las Condes, Providencia, Ñuñoa, Lo Barnechea, Vitacura, La Reina, Huechuraba, Santiago Centro y Chicureo.",
+        "KINEUM atiende a domicilio en Las Condes, Providencia, Ñuñoa, Lo Barnechea, Vitacura, La Reina, Peñalolén, Huechuraba, Santiago Centro y Chicureo.",
     keywords: [
         "kinesiología a domicilio sector oriente y centro de Santiago",
         "kinesiólogo a domicilio santiago comunas",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
     ],
     alternates: { canonical: URL },
     openGraph: {
-        title: "Cobertura KINEUM: Kinesiología en 8 Comunas y Chicureo",
+        title: "Cobertura KINEUM: Kinesiología en 9 Comunas y Chicureo",
         description:
-            "KINEUM atiende a domicilio en Las Condes, Providencia, Ñuñoa, Lo Barnechea, Vitacura, La Reina, Huechuraba, Santiago Centro y Chicureo.",
+            "KINEUM atiende a domicilio en Las Condes, Providencia, Ñuñoa, Lo Barnechea, Vitacura, La Reina, Peñalolén, Huechuraba, Santiago Centro y Chicureo.",
         url: URL,
         type: "website",
         locale: "es_CL",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 }
 
 const ZONAS: { id: ZonaComuna; titulo: string; texto: string }[] = [
-    { id: "oriente", titulo: "Sector oriente", texto: "Seis comunas, con la misma forma de coordinar la visita." },
+    { id: "oriente", titulo: "Sector oriente", texto: "Siete comunas, con la misma forma de coordinar la visita." },
     { id: "norte", titulo: "Sector norte", texto: "Huechuraba, solo en Pedro Fontova, El Carmen y Ciudad Empresarial, y Chicureo, sector de la comuna de Colina." },
     { id: "centro", titulo: "Santiago centro", texto: "Santiago Centro, con la misma forma de coordinar la visita." },
 ]

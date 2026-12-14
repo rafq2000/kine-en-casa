@@ -25,7 +25,7 @@ export interface Comuna {
     soloSectores?: boolean
     /** Zona que es un sector de otra comuna y se atiende como zona propia (Chicureo, de Colina; Ricardo, 24-nov-2026) */
     comunaOficial?: string
-    /** Valor por sesión en CUALQUIER plan cuando la zona tiene tarifa propia (Ricardo, 24-nov-2026: Lo Barnechea y Chicureo, $40.000) */
+    /** Valor por sesión en CUALQUIER plan cuando la zona tiene tarifa propia (Ricardo: Lo Barnechea y Chicureo, 24-nov-2026; Peñalolén, 13-dic-2026; $40.000) */
     precioSesion?: number
     /** Frase de contexto local, única por comuna */
     contexto: string
@@ -140,6 +140,29 @@ export const comunas: Comuna[] = [
         llegada: PRIMERA_VISITA_TEXTO,
     },
     {
+        // Vuelve el 14-dic-2026 (se había retirado el 9-nov). Misma tarifa que da el bot: $40.000 y 10 sesiones $400.000.
+        nombre: "Peñalolén",
+        slug: "penalolen",
+        provincia: "Santiago",
+        zona: "oriente",
+        cobertura: "full",
+        sectores: [
+            "Peñalolén Alto",
+            "Comunidad Ecológica",
+            "San Luis",
+            "Lo Hermida",
+            "Consistorial",
+            "Avenida Grecia",
+            "Quilín Oriente",
+            "Peñalolén Nuevo",
+        ],
+        precioSesion: 40000,
+        contexto:
+            "Peñalolén va de Avenida Grecia y Quilín hasta la zona precordillera: atendemos en toda la comuna, incluidos los sectores altos, sin recargo por traslado.",
+        referencias: "cerca de Av. Grecia, Tobalaba sur y la Comunidad Ecológica",
+        llegada: PRIMERA_VISITA_TEXTO,
+    },
+    {
         nombre: "Lo Barnechea",
         slug: "lo-barnechea",
         provincia: "Santiago",
@@ -220,7 +243,7 @@ export function getComuna(slug: string) {
     return comunas.find((c) => c.slug === slug)
 }
 
-/** Comunas con cobertura completa (hoy, las 8). */
+/** Comunas con cobertura completa (hoy, las 9). */
 export const comunasFull = comunas.filter((c) => c.cobertura === "full")
 
 /**
@@ -241,7 +264,7 @@ export function comunasVecinas(slug: string, limite = 11, soloFull = true) {
 // Chicureo no es comuna (es un sector de Colina): los textos que cuentan comunas lo nombran aparte
 const comunasOficiales = comunas.filter((c) => !c.comunaOficial)
 const zonasExtra = comunas.filter((c) => c.comunaOficial)
-/** "8 comunas y Chicureo" */
+/** "9 comunas y Chicureo" */
 export const COBERTURA_CORTA = `${comunasOficiales.length} comunas${zonasExtra.length ? ` y ${zonasExtra.map((c) => c.nombre).join(" y ")}` : ""}`
 
 /** 40000 -> "$40.000" */
@@ -249,7 +272,7 @@ export const clp = (n: number) => `$${String(n).replace(/\B(?=(\d{3})+(?!\d))/g,
 
 const enLista = (l: string[]) => (l.length > 1 ? `${l.slice(0, -1).join(", ")} y ${l.at(-1)}` : (l[0] ?? ""))
 /** Zonas con tarifa propia, agrupadas por valor (vacío si no hay). Hoy:
- *  "En Lo Barnechea y Chicureo la sesión vale $40.000 en cualquier plan (10 sesiones, $400.000; 4 sesiones, $160.000)" */
+ *  "En Peñalolén, Lo Barnechea y Chicureo la sesión vale $40.000 en cualquier plan (10 sesiones, $400.000; 4 sesiones, $160.000)" */
 export const TARIFA_PROPIA_TEXTO = [...new Set(comunas.map((c) => c.precioSesion).filter((p): p is number => !!p))]
     .map((p) => `En ${enLista(comunas.filter((c) => c.precioSesion === p).map((c) => c.nombre))} la sesión vale ${clp(p)} en cualquier plan (10 sesiones, ${clp(p * 10)}; 4 sesiones, ${clp(p * 4)})`)
     .join(". ")

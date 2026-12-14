@@ -264,11 +264,11 @@ async function main() {
 
     // T37 (7-oct-2026): las especialidad+comuna se consolidaron en su hub. Cada una debe
     // responder 308 en un solo salto hacia /kinesiologo-a-domicilio-{misma comuna}.
-    // 9-nov-2026: 8 comunas vigentes. Peñalolén y Macul se retiraron: su hub va a /cobertura
+    // 9-nov-2026: Macul se retiró (Peñalolén volvió el 14-dic-2026): su hub va a /cobertura
     // y sus especialidad+comuna a /servicios/{especialidad} (lib/rutas-retiradas.mjs).
     const ESPECIALIDADES = ['kinesiologia-geriatrica', 'kinesiologia-respiratoria', 'kinesiologia-traumatologica', 'rehabilitacion-neurologica', 'rehabilitacion-postquirurgica']
-    const COMUNAS = ['las-condes', 'vitacura', 'providencia', 'nunoa', 'la-reina', 'lo-barnechea', 'huechuraba', 'santiago-centro']
-    const RETIRADAS = ['penalolen', 'macul']
+    const COMUNAS = ['las-condes', 'vitacura', 'providencia', 'nunoa', 'la-reina', 'penalolen', 'lo-barnechea', 'huechuraba', 'santiago-centro']
+    const RETIRADAS = ['macul']
     const consolidadas = [
         ...ESPECIALIDADES.flatMap((e) => COMUNAS.map((c) => ({ ruta: `/${e}-${c}`, debe: `/kinesiologo-a-domicilio-${c}` }))),
         ...ESPECIALIDADES.flatMap((e) => RETIRADAS.map((c) => ({ ruta: `/${e}-${c}`, debe: `/servicios/${e.split('-').pop()}` }))),

@@ -93,7 +93,7 @@ const PREGUNTAS = [
     },
     {
         q: "¿En qué comunas atienden?",
-        a: "Las Condes, Vitacura, Lo Barnechea, Providencia, La Reina, Ñuñoa, Chicureo, Santiago Centro y Huechuraba (solo Pedro Fontova, El Carmen y Ciudad Empresarial).",
+        a: "Las Condes, Vitacura, Lo Barnechea, Providencia, La Reina, Peñalolén, Ñuñoa, Chicureo, Santiago Centro y Huechuraba (solo Pedro Fontova, El Carmen y Ciudad Empresarial).",
     },
 ]
 

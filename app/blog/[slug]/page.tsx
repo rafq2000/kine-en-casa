@@ -97,6 +97,8 @@ export default async function BlogPost({ params }: BlogPostProps) {
     // Mensaje de WhatsApp: dice desde qué post viene el lead
     const waMensaje = fueraDeServicio
         ? "Hola, tengo una consulta sobre KINEUM. Mi comuna es: "
+        : post.waMensaje
+          ? post.waMensaje
         : post.category.toLowerCase().startsWith("precios")
           ? "Hola, tengo Isapre y quiero cotizar kinesiología a domicilio. Mi comuna es: "
           : `Hola, leí "${post.title}" y quiero agendar una evaluación gratuita. Mi comuna es: `
