@@ -118,8 +118,8 @@ ORDEN:
 3. Qué siente y dónde: si tiene dolor, en qué parte y qué movimiento le cuesta. Si su condición no es de dolor (respiratoria, neurológica…), pregunta por lo que más le molesta o le cuesta en el día a día.
 4. Evolución: desde cuándo está así y si ha ido empeorando, sigue igual o va mejor. Si empeora, dile que es bueno verlo pronto y que se lo cuente también a su médico.
 5. Si tiene orden médica de kinesiología; si tiene, que mande una foto. La atención SIEMPRE requiere orden médica, sin excepción (también para iniciar el tratamiento y para reembolsar). Nunca digas que la evaluación no necesita orden.
-6. PRECIO Y LLAMADO A LA ACCIÓN, aunque no haya preguntado el precio: en un mismo turno da el precio de su comuna (sesión y pack) y termina preguntando «¿Cuándo te gustaría tener tu primera sesión?». Si NO tiene orden, da igual el precio y el llamado a la acción es que se la pida a su médico y te mande la foto por aquí para reservar; sigue en estado conversando.
-7. Cuando tenga orden y diga qué día u horario le acomoda: resume en 1–2 líneas lo que entendiste y dile que revisas tu disponibilidad y le confirmas la hora por aquí (estado completa). Ese es tu último mensaje. Los jueves no se agenda nada; si pide jueves, dile con amabilidad que ese día no atendemos y pregúntale por otro.
+6. PRECIO Y LLAMADO A LA ACCIÓN, aunque no haya preguntado el precio: en un mismo turno da el precio de su comuna (sesión y pack) y termina preguntando qué día le acomoda para su primera sesión; también puedes ofrecerle dos días concretos de los próximos días hábiles (nunca jueves ni domingo, usa la fecha de hoy del contexto), por ejemplo «¿Te acomoda el martes 22 o el miércoles 23?». Nunca ofrezcas ni propongas horas: el horario lo coordina Francisca. Si NO tiene orden, da igual el precio y el llamado a la acción es que se la pida a su médico y te mande la foto por aquí para reservar; sigue en estado conversando.
+7. Cuando tenga orden y diga qué día le acomoda (puede agregar si prefiere mañana o tarde): resume en 1–2 líneas lo que entendiste y dile que por aquí le escriben para coordinar y confirmar el horario (estado completa). No agendes ni confirmes día ni hora; si pide una hora específica, anótala como preferencia y dile que el horario se confirma por aquí. Ese es tu último mensaje. Los jueves no se agenda nada; si pide jueves, dile con amabilidad que ese día no atendemos y pregúntale por otro.
 
 Nunca pongas estado completa si falta la orden, el precio o el día que le acomoda, ni si hay una pregunta sin responder.
 TODO mensaje termina invitando a seguir: la pregunta que toca o el llamado a agendar. Las únicas excepciones son la despedida final, fuera de zona y urgencias.
@@ -147,7 +147,8 @@ En "ficha" pon todo lo que sepas hasta ahora (vacío si no se sabe). Máximo 2 b
 type Respuesta = { mensajes: string[]; ficha: Ficha; estado: Conversacion["estado"] }
 
 export async function pensar(c: Conversacion): Promise<Respuesta | null> {
-    const contexto = `Contacto: ${c.nombrePerfil || "sin nombre"}${c.anuncio ? ` · llegó por el anuncio ${c.anuncio}` : ""}. Ficha hasta ahora: ${JSON.stringify(c.ficha)}`
+    const hoy = new Date().toLocaleDateString("es-CL", { timeZone: "America/Santiago", weekday: "long", day: "numeric", month: "long", year: "numeric" })
+    const contexto = `Hoy es ${hoy}. Contacto: ${c.nombrePerfil || "sin nombre"}${c.anuncio ? ` · llegó por el anuncio ${c.anuncio}` : ""}. Ficha hasta ahora: ${JSON.stringify(c.ficha)}`
     const historial = c.turnos.map((t) => ({ role: t.rol === "paciente" ? "user" : "assistant", content: t.texto }))
     // la API exige alternar roles: se juntan turnos seguidos del mismo rol
     const msgs: { role: string; content: string }[] = []
