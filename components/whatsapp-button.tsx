@@ -7,7 +7,7 @@ import { MessageCircle, Phone } from "lucide-react"
 
 
 export function WhatsAppButton({
-    mensaje = "Hola, quiero agendar una evaluación gratuita de kinesiología a domicilio. Mi comuna es: ",
+    mensaje = "Hola, quiero agendar una sesión de kinesiología a domicilio. Mi comuna es: ",
 }: {
     mensaje?: string
 }) {

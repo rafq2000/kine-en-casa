@@ -95,9 +95,9 @@ export default function ServicioPage({ contenido, especialidadSlug }: Props) {
               areaServed: comunas.map((c) => ({ "@type": c.comunaOficial ? "Place" : "City", name: c.nombre })),
               offers: {
                   "@type": "Offer",
-                  price: "35000",
+                  price: "40000",
                   priceCurrency: "CLP",
-                  description: "Valor por sesión en el plan de 10 sesiones. Evaluación inicial gratuita.",
+                  description: "Valor por sesión. La evaluación va incluida en la primera sesión.",
                   url: "https://kineum.cl/precios",
               },
           }
@@ -204,7 +204,7 @@ export default function ServicioPage({ contenido, especialidadSlug }: Props) {
                             <div className="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
                                 <ShieldCheck className="h-5 w-5 text-emerald-600 mb-2" />
                                 <p className="text-sm font-semibold text-slate-900">Evaluación inicial</p>
-                                <p className="text-sm text-slate-600">Gratuita y sin compromiso</p>
+                                <p className="text-sm text-slate-600">Incluida en la primera sesión</p>
                             </div>
                             <div className="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
                                 <Clock className="h-5 w-5 text-amber-600 mb-2" />
@@ -222,7 +222,7 @@ export default function ServicioPage({ contenido, especialidadSlug }: Props) {
                                     className="bg-white rounded-xl p-4 border border-slate-200 shadow-sm hover:border-amber-300 transition-colors"
                                 >
                                     <CircleDollarSign className="h-5 w-5 text-amber-600 mb-2" />
-                                    <p className="text-sm font-semibold text-slate-900">Desde $35.000 por sesión</p>
+                                    <p className="text-sm font-semibold text-slate-900">$40.000 por sesión</p>
                                     <p className="text-sm text-amber-700">Ver planes y reembolso</p>
                                 </Link>
                             )}
@@ -321,7 +321,7 @@ export default function ServicioPage({ contenido, especialidadSlug }: Props) {
                         <div className="max-w-5xl">
                             <h2 className="text-3xl md:text-4xl font-bold font-serif mb-4">Precio y reembolso</h2>
                             <p className="text-lg text-slate-300 mb-10 max-w-3xl">
-                                La evaluación inicial en tu casa es gratuita y recién después te decimos cuántas sesiones
+                                La evaluación va incluida en la primera sesión, en tu casa, y ahí te decimos cuántas sesiones
                                 necesitas. Todas las sesiones duran 60 minutos.
                             </p>
                             <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
@@ -365,7 +365,7 @@ export default function ServicioPage({ contenido, especialidadSlug }: Props) {
                                 className="inline-flex items-center justify-center gap-3 bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-8 py-4 rounded-xl transition-colors"
                             >
                                 <MessageCircle className="h-5 w-5" />
-                                Agendar evaluación gratuita
+                                Agendar primera sesión
                             </a>
                         </div>
                     </div>

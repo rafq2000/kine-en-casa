@@ -21,7 +21,7 @@ export function SiteFooter() {
                             </Link>
                         </div>
                         <p className="text-slate-400 text-sm leading-relaxed mb-6">
-                            Kinesiología a domicilio particular en 9 comunas del sector oriente y centro de Santiago y en Chicureo, de lunes a sábado. Evaluación inicial gratuita.
+                            Kinesiología a domicilio particular en 9 comunas del sector oriente y centro de Santiago y en Chicureo, de lunes a sábado. La evaluación va incluida en la primera sesión.
                         </p>
                         <div className="flex space-x-3">
                             <div className="bg-slate-900 p-2 rounded-lg border border-slate-800 hover:border-amber-900/50 transition-colors">
@@ -120,7 +120,7 @@ export function SiteFooter() {
                                 <MessageCircle className="h-5 w-5 text-amber-500 mt-0.5" />
                                 <div>
                                     <a
-                                        href={`https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Hola, quiero agendar una evaluación gratuita de kinesiología a domicilio. Mi comuna es: ")}`}
+                                        href={`https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Hola, quiero agendar una sesión de kinesiología a domicilio. Mi comuna es: ")}`}
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="block text-white font-medium hover:text-amber-400 transition-colors"
