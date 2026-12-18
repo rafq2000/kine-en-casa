@@ -187,6 +187,11 @@ export const serviciosContenido: Record<string, ContenidoServicio> = {
                     'El manejo es principalmente médico y de soporte. La [revisión Cochrane de 2023](https://pubmed.ncbi.nlm.nih.gov/37010196/) concluyó que las técnicas convencionales (vibración, percusión y drenaje postural) y las de espiración forzada no cambian la gravedad de la bronquiolitis, y encontró evidencia de baja certeza de una mejoría leve a moderada con las técnicas de espiración lenta. Por eso la KTR se indica solo en casos seleccionados, cuando el médico lo considera, y con técnicas suaves y lentas.',
                     'En el síndrome bronquial obstructivo recurrente el trabajo suele ser periódico y se acompaña de educación a los padres: aseo nasal correcto, posiciones que favorecen el descanso y, sobre todo, reconocer a tiempo cuándo el cuadro se está complicando.',
                 ],
+                enlace: {
+                    antes: 'Todo el detalle para lactantes y niños está en',
+                    texto: 'kinesiología respiratoria infantil a domicilio',
+                    href: '/servicios/respiratoria-infantil',
+                },
             },
             {
                 h2: 'Señales de urgencia: no llames al kinesiólogo, ve a urgencias',
@@ -595,6 +600,343 @@ export const serviciosContenido: Record<string, ContenidoServicio> = {
             "whatsapp": "Hola, necesito kinesiología postoperatoria a domicilio"
         },
         "revisado": "2026-09-17"
+    },
+
+    'respiratoria-infantil': {
+        slug: 'respiratoria-infantil',
+        url: 'https://kineum.cl/servicios/respiratoria-infantil',
+        breadcrumb: 'Kinesiología respiratoria infantil',
+        kicker: 'Lactantes y niños',
+        h1: 'Kinesiología Respiratoria Infantil a Domicilio',
+        intro:
+            'Tu hijo tiene secreciones que no logra sacar, respira con ruido, duerme mal y el pediatra indicó kinesiterapia respiratoria (KTR). La hacemos en tu casa, en Santiago oriente y centro, para que no tengas que salir con un niño enfermo a una sala de espera llena de otros virus. Atendemos lactantes, preescolares y escolares, siempre con la orden del pediatra o broncopulmonar.',
+        secciones: [
+            {
+                h2: 'Por qué los niños pequeños necesitan ayuda para eliminar secreciones',
+                parrafos: [
+                    'La vía aérea de un lactante es estrecha: un poco de secreción la obstruye mucho más que en un adulto. Además, hasta los dos o tres años los niños no saben toser con fuerza ni sonarse, y respiran principalmente por la nariz, así que una nariz tapada les cuesta el sueño y la alimentación.',
+                    'La kinesiterapia respiratoria infantil usa técnicas suaves y lentas, adaptadas a la edad, que aprovechan la respiración del propio niño para movilizar las secreciones hacia donde puedan eliminarse. No son golpes en la espalda: en lactantes se privilegian las técnicas de espiración lenta, que son las que tienen mejor respaldo.',
+                ],
+            },
+            {
+                h2: 'Cuadros que tratamos con indicación médica',
+                parrafos: [
+                    'El pediatra o broncopulmonar define si la KTR corresponde y con qué frecuencia. Los motivos de derivación más habituales son:',
+                ],
+                lista: [
+                    'Bronquiolitis por virus respiratorio sincicial (VRS) u otros virus, en casos seleccionados.',
+                    'Síndrome bronquial obstructivo (SBO) agudo o recurrente.',
+                    'Neumonía en recuperación, con secreciones o zonas mal ventiladas.',
+                    'Atelectasias y secreciones persistentes después de una infección.',
+                    'Niños con condiciones neurológicas o neuromusculares que tosen con poca fuerza.',
+                ],
+                enlace: {
+                    antes: 'Si tu hijo es adulto o adolescente con un cuadro respiratorio, revisa también la',
+                    texto: 'kinesiología respiratoria para adultos',
+                    href: '/servicios/respiratoria',
+                },
+            },
+            {
+                h2: 'Señales de urgencia: ante esto, ve directo a urgencias',
+                parrafos: [
+                    'La KTR complementa el tratamiento médico y no reemplaza una consulta de urgencia. Acude de inmediato si tu hijo presenta:',
+                ],
+                lista: [
+                    'Respiración muy rápida, quejido o hundimiento de costillas y cuello al respirar.',
+                    'Labios o piel de color azulado.',
+                    'Rechazo del pecho o la mamadera, o muy poca orina.',
+                    'Pausas respiratorias, decaimiento marcado o somnolencia excesiva.',
+                    'Fiebre en un lactante menor de 3 meses.',
+                ],
+                alerta: true,
+            },
+            {
+                h2: 'Cómo es la sesión en tu casa',
+                parrafos: [
+                    'La sesión dura alrededor de una hora e incluye evaluación respiratoria, técnicas de higiene bronquial, aseo nasal y educación a los padres. Es normal que un lactante llore durante parte de la sesión: el llanto no significa dolor, y el kinesiólogo explica cada paso.',
+                ],
+                listaTitulo: 'Qué incluye',
+                lista: [
+                    'Control de saturación de oxígeno y frecuencia respiratoria antes y después.',
+                    'Técnicas de espiración lenta y desobstrucción nasal adaptadas a la edad.',
+                    'Enseñanza del aseo nasal con suero fisiológico, que los padres pueden repetir entre sesiones.',
+                    'Posiciones para dormir y alimentarse mejor durante el cuadro.',
+                    'Qué vigilar en las horas siguientes y cuándo volver a consultar al médico.',
+                ],
+            },
+            {
+                h2: 'Por qué hacerla a domicilio',
+                parrafos: [
+                    'En invierno, una sala de espera expone a un niño que ya está enfermo a otros virus. En la casa el niño está más tranquilo, con sus padres y sus cosas, y una sesión con un niño tranquilo rinde más. Además los padres aprenden las técnicas en el mismo lugar donde tendrán que aplicarlas de madrugada.',
+                    'Atendemos en Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Peñalolén, Lo Barnechea, Huechuraba, Santiago Centro y Chicureo, de lunes a sábado según disponibilidad.',
+                ],
+            },
+        ],
+        faqs: [
+            {
+                q: '¿Necesito orden médica para la kinesiología respiratoria de mi hijo?',
+                a: 'Sí. La KTR infantil se hace con indicación del pediatra o broncopulmonar, que define si corresponde y con qué frecuencia. Además, la orden te permite pedir el reembolso en tu Isapre o seguro complementario.',
+            },
+            {
+                q: '¿Desde qué edad se puede hacer KTR?',
+                a: 'Desde recién nacidos, si el médico la indica. Las técnicas se adaptan a la edad: en lactantes son suaves y lentas, y en niños mayores se suman juegos de soplo y ejercicios de respiración.',
+            },
+            {
+                q: '¿Cuántas sesiones necesita mi hijo?',
+                a: 'En un cuadro agudo suelen bastar pocas sesiones, a veces en días seguidos. En el SBO recurrente el trabajo es periódico. La frecuencia la define la indicación médica y la evolución del niño.',
+            },
+            {
+                q: '¿Le duele la KTR a un bebé?',
+                a: 'No es dolorosa, pero el aseo nasal y algunas maniobras incomodan y es habitual que el bebé llore. Puedes estar presente durante toda la sesión.',
+            },
+            {
+                q: '¿Atienden el mismo día?',
+                a: 'Depende de la agenda en tu comuna. Escríbenos por WhatsApp con la edad del niño y la indicación del médico, y te decimos el primer horario disponible.',
+            },
+        ],
+        cta: {
+            titulo: '¿El pediatra indicó KTR?',
+            texto: 'Cuéntanos la edad de tu hijo, en qué comuna estás y qué indicó el médico. Coordinamos la visita sin que tengas que salir de la casa.',
+            boton: 'Coordinar KTR infantil',
+            whatsapp: 'Hola, necesito kinesiología respiratoria infantil a domicilio',
+        },
+        revisado: '2026-12-17',
+    },
+
+    pediatrica: {
+        slug: 'pediatrica',
+        url: 'https://kineum.cl/servicios/pediatrica',
+        breadcrumb: 'Kinesiología pediátrica',
+        kicker: 'Estimulación temprana y desarrollo motor',
+        h1: 'Kinesiología Pediátrica y Estimulación Temprana a Domicilio',
+        intro:
+            'Tu pediatra notó que tu bebé está más "blandito" de lo esperado, que aún no sostiene la cabeza, no se sienta o camina con rigidez, y te indicó kinesiología. Trabajamos en tu casa, en el suelo y con sus juguetes, que es donde un niño se mueve de verdad, y te enseñamos a estimularlo entre sesiones. Siempre con la orden del pediatra, neurólogo infantil o fisiatra.',
+        secciones: [
+            {
+                h2: 'Qué es la kinesiología pediátrica',
+                parrafos: [
+                    'Es la rehabilitación del movimiento en bebés y niños. Evalúa cómo el niño controla su cabeza y su tronco, cómo rueda, gatea, se sienta y camina, y diseña un plan para que alcance esos hitos de la mejor forma posible.',
+                    'En la primera infancia el sistema nervioso es especialmente plástico, y por eso la intervención temprana tiene sentido: no se trata de "esperar a ver si se le pasa", sino de evaluar y actuar a tiempo cuando el médico lo indica.',
+                ],
+            },
+            {
+                h2: 'Motivos de consulta frecuentes',
+                parrafos: [
+                    'Estos son los cuadros por los que pediatras y neurólogos infantiles suelen derivar a kinesiología motora:',
+                ],
+                lista: [
+                    'Estimulación temprana y retraso del desarrollo psicomotor.',
+                    'Hipotonía: bebés con tono muscular bajo, que cuesta sostener o se "escurren" en brazos.',
+                    'Hipertonía y espasticidad: rigidez, puños cerrados persistentes, marcha en punta de pies.',
+                    'Síndrome de Down y otras condiciones genéticas o congénitas.',
+                    'Tortícolis congénita y asimetrías de cabeza o postura.',
+                    'Seguimiento motor de prematuros.',
+                ],
+            },
+            {
+                h2: 'Por qué en la casa funciona mejor para un niño',
+                parrafos: [
+                    'Un bebé se mueve con confianza en su propio espacio. En un box desconocido muchas veces llora, se inhibe y la sesión rinde poco. En la casa jugamos en su alfombra, con sus juguetes, y entrenamos lo que realmente va a usar: su cuna, su silla, su escalón.',
+                    'Lo más importante ocurre entre sesiones. Los padres aprenden a cargar, posicionar y jugar con el niño de forma que estimule su desarrollo todos los días, y eso multiplica lo que se hace en una hora de terapia.',
+                ],
+            },
+            {
+                h2: 'Cómo es la primera sesión',
+                parrafos: [
+                    'Revisamos la orden médica y la historia del embarazo y el parto, observamos cómo se mueve el niño jugando y medimos los hitos motores esperados para su edad. Al final te explicamos qué encontramos, qué objetivos proponemos y qué puedes hacer en casa desde ese mismo día.',
+                ],
+            },
+        ],
+        faqs: [
+            {
+                q: '¿Necesito orden médica?',
+                a: 'Sí. Trabajamos con la orden del pediatra, neurólogo infantil o fisiatra. El médico hace el diagnóstico y la kinesiología trabaja el movimiento según esa indicación.',
+            },
+            {
+                q: '¿Desde qué edad atienden?',
+                a: 'Desde recién nacidos. En prematuros y bebés con condiciones congénitas, mientras antes se empiece con indicación médica, mejor se aprovecha el desarrollo.',
+            },
+            {
+                q: '¿Cuántas veces a la semana?',
+                a: 'Lo define la indicación médica y la evaluación. Suele ser una o dos veces por semana, con tareas diarias para la familia.',
+            },
+            {
+                q: '¿Qué tengo que tener en la casa?',
+                a: 'Nada especial: una alfombra o colchoneta en el suelo y los juguetes del niño. El kinesiólogo lleva el material de terapia.',
+            },
+        ],
+        cta: {
+            titulo: '¿El médico indicó kinesiología para tu hijo?',
+            texto: 'Cuéntanos la edad del niño, qué indicó el médico y en qué comuna estás. Coordinamos la primera sesión en tu casa.',
+            boton: 'Coordinar kinesiología pediátrica',
+            whatsapp: 'Hola, necesito kinesiología pediátrica a domicilio',
+        },
+        revisado: '2026-12-17',
+    },
+
+    'piso-pelvico': {
+        slug: 'piso-pelvico',
+        url: 'https://kineum.cl/servicios/piso-pelvico',
+        breadcrumb: 'Kinesiología de piso pélvico',
+        kicker: 'Embarazo, postparto y cesárea',
+        h1: 'Kinesiología de Piso Pélvico a Domicilio',
+        intro:
+            'Estás embarazada y quieres preparar tu cuerpo para el parto, o ya tuviste a tu bebé y notas escapes de orina, una cicatriz de cesárea tirante o el abdomen que no vuelve a su lugar. La kinesiología de piso pélvico trabaja todo eso, y hacerla en tu casa te evita salir con un recién nacido. Atendemos con la orden de tu ginecólogo o matrona.',
+        secciones: [
+            {
+                h2: 'Qué es el piso pélvico y por qué se resiente',
+                parrafos: [
+                    'Es el conjunto de músculos que cierra la pelvis por abajo: sostiene la vejiga, el útero y el recto, ayuda a controlar la orina y los gases y participa en la vida sexual. Durante el embarazo soporta un peso creciente, y en el parto vaginal se estira al máximo.',
+                    'Los escapes de orina al toser, reír o saltar son frecuentes después del parto, pero frecuente no significa normal ni definitivo: el entrenamiento de los músculos del piso pélvico es el tratamiento de primera línea para la incontinencia de esfuerzo en las guías clínicas.',
+                ],
+            },
+            {
+                h2: 'Qué tratamos',
+                parrafos: [
+                    'Siempre con evaluación inicial y un plan individual:',
+                ],
+                lista: [
+                    'Preparación del piso pélvico durante el embarazo.',
+                    'Recuperación postparto, después de parto vaginal o cesárea.',
+                    'Manejo de la cicatriz de cesárea: adherencias, sensibilidad y tirantez.',
+                    'Diástasis de los rectos abdominales.',
+                    'Incontinencia urinaria de esfuerzo y urgencia.',
+                    'Retorno seguro al ejercicio después del parto.',
+                ],
+            },
+            {
+                h2: 'La cicatriz de cesárea también se rehabilita',
+                parrafos: [
+                    'Una cesárea es una cirugía abdominal. La cicatriz puede quedar adherida a los tejidos de abajo, con sensación de tirantez, adormecimiento o molestia al moverse. Una vez cerrada y con el visto bueno médico, se trabaja con técnicas manuales y ejercicios para devolverle movilidad, y se recupera la musculatura abdominal de forma progresiva.',
+                ],
+            },
+            {
+                h2: 'Por qué en tu casa',
+                parrafos: [
+                    'En el postparto salir de la casa es una logística completa: el bebé, los horarios de alimentación, el cansancio. En casa la sesión se adapta a esos tiempos, y la privacidad hace más fácil hablar de temas íntimos con tranquilidad.',
+                    'Atendemos en Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Peñalolén, Lo Barnechea, Huechuraba, Santiago Centro y Chicureo.',
+                ],
+            },
+            {
+                h2: 'Cuándo consultar con tu médico antes',
+                parrafos: [
+                    'Estas señales requieren evaluación médica, no solo kinesiología:',
+                ],
+                lista: [
+                    'Sangrado abundante, fiebre o dolor intenso en el postparto.',
+                    'Enrojecimiento, calor o secreción en la cicatriz de la cesárea.',
+                    'Sensación de bulto que sale por la vagina.',
+                    'Dolor o ardor al orinar.',
+                ],
+                alerta: true,
+            },
+        ],
+        faqs: [
+            {
+                q: '¿Cuándo puedo empezar después del parto?',
+                a: 'Los ejercicios suaves de respiración y activación suelen poder empezar pronto, y el trabajo más completo después del control postparto, con el visto bueno de tu ginecólogo o matrona. Cada caso es distinto, sobre todo después de una cesárea.',
+            },
+            {
+                q: '¿Necesito orden médica?',
+                a: 'Sí. Trabajamos con la orden de tu ginecólogo, matrona o médico tratante, que además te permite pedir el reembolso en tu Isapre o seguro complementario.',
+            },
+            {
+                q: '¿Sirve durante el embarazo?',
+                a: 'Sí. Entrenar el piso pélvico durante el embarazo ayuda a prevenir la incontinencia y prepara el cuerpo para el parto y la recuperación.',
+            },
+            {
+                q: '¿Puedo tener al bebé conmigo durante la sesión?',
+                a: 'Sí. La sesión se adapta a los tiempos del bebé, y es una de las ventajas de hacerla en la casa.',
+            },
+        ],
+        cta: {
+            titulo: 'Recupera tu piso pélvico sin salir de casa',
+            texto: 'Cuéntanos en qué etapa estás (embarazo o postparto), si tuviste cesárea y en qué comuna vives. Coordinamos la primera sesión.',
+            boton: 'Coordinar piso pélvico',
+            whatsapp: 'Hola, necesito kinesiología de piso pélvico a domicilio',
+        },
+        revisado: '2026-12-17',
+    },
+
+    dermatofuncional: {
+        slug: 'dermatofuncional',
+        url: 'https://kineum.cl/servicios/dermatofuncional',
+        breadcrumb: 'Kinesiología dermatofuncional',
+        kicker: 'Post cirugía plástica y linfedema',
+        h1: 'Kinesiología Dermatofuncional y Drenaje Linfático a Domicilio',
+        intro:
+            'Te operaste una abdominoplastia, una liposucción, una mamoplastia o un lifting, y tu cirujano indicó drenaje linfático y kinesiología. En las primeras semanas cuesta moverse, la faja aprieta y lo último que quieres es trasladarte. Vamos a tu casa y seguimos al pie de la letra las indicaciones de tu cirujano. También tratamos linfedema y cicatrices.',
+        secciones: [
+            {
+                h2: 'Qué hace la kinesiología después de una cirugía plástica',
+                parrafos: [
+                    'Después de una cirugía estética el cuerpo acumula líquido e inflamación en la zona tratada. El drenaje linfático manual ayuda a movilizar ese líquido, y el manejo kinésico de la cicatriz y de los tejidos busca prevenir fibrosis, irregularidades y adherencias.',
+                    'El objetivo es acompañar el resultado de la cirugía: menos edema, tejidos más blandos, cicatriz de mejor calidad y vuelta progresiva a tus actividades. El número de sesiones y el momento de empezar los define tu cirujano.',
+                ],
+            },
+            {
+                h2: 'Cirugías que acompañamos',
+                parrafos: [
+                    'Trabajamos según el protocolo de cada cirujano:',
+                ],
+                lista: [
+                    'Abdominoplastia, liposucción y mini lipo (lipoescultura).',
+                    'Lifting facial, rinoplastia y otoplastia.',
+                    'Mastopexia, aumento mamario y reducción mamaria.',
+                    'Cirugías combinadas y otras indicadas por tu cirujano plástico o vascular.',
+                ],
+            },
+            {
+                h2: 'Linfedema: tratamiento y control a domicilio',
+                parrafos: [
+                    'El linfedema es la acumulación crónica de linfa en un brazo o una pierna, frecuente después de cirugías oncológicas con extracción de ganglios, o de origen primario. Se trata con terapia descongestiva compleja: drenaje linfático manual, vendaje o prenda de compresión, ejercicios y cuidado de la piel.',
+                    'Es un tratamiento de constancia, y hacerlo en la casa facilita sostenerlo en el tiempo, sobre todo cuando el paciente está cansado por otros tratamientos.',
+                ],
+            },
+            {
+                h2: 'Cicatrices',
+                parrafos: [
+                    'Una cicatriz adherida, engrosada o sensible se puede trabajar con técnicas manuales, ejercicios y educación en el cuidado diario, una vez que está cerrada y con el visto bueno del médico.',
+                ],
+            },
+            {
+                h2: 'Señales para avisar a tu cirujano',
+                parrafos: [
+                    'El drenaje no reemplaza los controles médicos. Avisa de inmediato a tu cirujano si notas:',
+                ],
+                lista: [
+                    'Fiebre, enrojecimiento, calor o secreción en la herida.',
+                    'Dolor e hinchazón en una pantorrilla, o falta de aire repentina.',
+                    'Aumento brusco del volumen de un lado.',
+                ],
+                alerta: true,
+            },
+        ],
+        faqs: [
+            {
+                q: '¿Cuándo empiezo el drenaje linfático después de la cirugía?',
+                a: 'Lo define tu cirujano. Muchos protocolos lo indican durante los primeros días o semanas del postoperatorio; nosotros seguimos su indicación.',
+            },
+            {
+                q: '¿Necesito orden médica?',
+                a: 'Sí. Trabajamos con la indicación de tu cirujano o médico tratante, y con ella puedes pedir el reembolso en tu Isapre o seguro complementario si tu plan lo cubre.',
+            },
+            {
+                q: '¿Cuántas sesiones se necesitan?',
+                a: 'Depende de la cirugía y de tu evolución. Tu cirujano suele indicar un número de sesiones, y lo ajustamos según cómo responden los tejidos.',
+            },
+            {
+                q: '¿En qué comunas atienden?',
+                a: 'Las Condes, Vitacura, Providencia, Ñuñoa, La Reina, Peñalolén, Lo Barnechea, Huechuraba, Santiago Centro y Chicureo.',
+            },
+        ],
+        cta: {
+            titulo: '¿Te operaste y tu cirujano indicó drenaje?',
+            texto: 'Cuéntanos qué cirugía tuviste, la fecha y en qué comuna estás. Coordinamos las sesiones en tu casa según las indicaciones de tu cirujano.',
+            boton: 'Coordinar drenaje a domicilio',
+            whatsapp: 'Hola, necesito drenaje linfático / kinesiología postoperatoria de cirugía plástica a domicilio',
+        },
+        revisado: '2026-12-17',
     },
 
     nosotros: {

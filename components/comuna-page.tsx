@@ -371,7 +371,7 @@ export default function ComunaPage({ data }: ComunaPageProps) {
                 <div className="container mx-auto px-4">
                     <div className="max-w-3xl">
                         <h2 className="text-3xl md:text-4xl font-bold text-slate-900 font-serif mb-4">
-                            Kine a domicilio en {data.nombre}: las 5 especialidades
+                            Kine a domicilio en {data.nombre}: las {especialidades.length} especialidades
                         </h2>
                         <p className="text-lg text-slate-600 mb-10">
                             Qué tratamos en {data.nombre} y cómo se adapta la sesión a tu casa, especialidad por especialidad.

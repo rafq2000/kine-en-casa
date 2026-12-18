@@ -50,6 +50,18 @@ export function SiteFooter() {
                             <li className="hover:text-amber-400 transition-colors cursor-pointer">
                                 <Link href="/servicios/geriatrica">Kinesiología geriátrica (adulto mayor)</Link>
                             </li>
+                            <li className="hover:text-amber-400 transition-colors cursor-pointer">
+                                <Link href="/servicios/respiratoria-infantil">Kinesiología respiratoria infantil</Link>
+                            </li>
+                            <li className="hover:text-amber-400 transition-colors cursor-pointer">
+                                <Link href="/servicios/pediatrica">Kinesiología pediátrica y estimulación temprana</Link>
+                            </li>
+                            <li className="hover:text-amber-400 transition-colors cursor-pointer">
+                                <Link href="/servicios/piso-pelvico">Kinesiología de piso pélvico</Link>
+                            </li>
+                            <li className="hover:text-amber-400 transition-colors cursor-pointer">
+                                <Link href="/servicios/dermatofuncional">Drenaje linfático post cirugía plástica</Link>
+                            </li>
                         </ul>
                         <h4 className="font-bold text-white mb-4 mt-8 text-sm uppercase tracking-wider">Información</h4>
                         <ul className="space-y-3 text-sm">

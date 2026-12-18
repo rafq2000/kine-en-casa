@@ -108,12 +108,20 @@ export default function HomePage() {
       ],
     },
     {
-      title: "Kinesiología Respiratoria",
-      description: "KTR para niños y adultos, con indicación médica",
+      title: "Kinesiología Respiratoria Infantil",
+      description: "KTR para lactantes y niños, con indicación del pediatra",
       icon: Stethoscope,
       image: "/respiratory-therapy-baby.png",
+      href: "/servicios/respiratoria-infantil",
+      features: ["Bronquiolitis y VRS", "Síndrome bronquial obstructivo (SBO)", "Neumonía infantil", "Aseo nasal y educación a los padres"],
+    },
+    {
+      title: "Kinesiología Respiratoria",
+      description: "KTR para adultos, con indicación médica",
+      icon: Stethoscope,
+      image: "/respiratory-therapy-session.png",
       href: "/servicios/respiratoria",
-      features: ["Bronquiolitis y SBO en niños", "Neumonía y EPOC en adultos", "Despeje de secreciones", "Ejercicios respiratorios"],
+      features: ["Neumonía en recuperación", "EPOC y asma", "Despeje de secreciones", "Ejercicios respiratorios"],
     },
     {
       title: "Kinesiología Traumatológica",
@@ -352,7 +360,7 @@ export default function HomePage() {
               <span className="text-amber-700">a Domicilio</span>
             </h2>
             <p className="text-xl text-slate-600 max-w-4xl mx-auto leading-relaxed">
-              Cinco especialidades de kinesiología a domicilio, con un plan adaptado a cada paciente y el
+              Nueve especialidades de kinesiología a domicilio, con un plan adaptado a cada paciente y el
               equipamiento que la sesión necesita.
             </p>
           </div>
@@ -412,6 +420,12 @@ export default function HomePage() {
                 </Card>
             ))}
           </div>
+          <p className="text-center text-lg text-slate-600 mt-12 max-w-4xl mx-auto leading-relaxed">
+            También a domicilio:{" "}
+            <Link href="/servicios/pediatrica" className="text-amber-700 font-medium hover:underline">kinesiología pediátrica y estimulación temprana</Link>,{" "}
+            <Link href="/servicios/piso-pelvico" className="text-amber-700 font-medium hover:underline">piso pélvico en embarazo, postparto y cesárea</Link> y{" "}
+            <Link href="/servicios/dermatofuncional" className="text-amber-700 font-medium hover:underline">drenaje linfático post cirugía plástica y linfedema</Link>.
+          </p>
         </div>
       </section>
 

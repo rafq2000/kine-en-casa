@@ -206,7 +206,7 @@ export default function Page() {
                             ))}
                         </div>
                         <p className="text-sm text-slate-500 mt-6">
-                            La página de cada comuna incluye las 5 especialidades, con el detalle local y los centros de salud de referencia.
+                            La página de cada comuna incluye las {especialidades.length} especialidades, con el detalle local y los centros de salud de referencia.
                         </p>
                     </div>
                 </div>

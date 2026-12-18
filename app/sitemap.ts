@@ -19,6 +19,11 @@ const MODIFICADO: Record<string, string> = {
     '/servicios/neurologica': '2026-10-07',
     '/servicios/traumatologica': '2026-10-07',
     '/servicios/postquirurgica': '2026-10-05',
+    // 17-dic-2026: nacen 4 especialidades (poner la fecha del deploy si se publica otro día)
+    '/servicios/respiratoria-infantil': '2026-12-17',
+    '/servicios/pediatrica': '2026-12-17',
+    '/servicios/piso-pelvico': '2026-12-17',
+    '/servicios/dermatofuncional': '2026-12-17',
     '/precios': '2026-12-14',
     '/como-funciona': '2026-12-14',
     '/blog': '2026-09-17',
@@ -28,7 +33,8 @@ const MODIFICADO: Record<string, string> = {
     // Los hubs /kinesiologo-a-domicilio-*: absorbieron el texto local de las especialidad+comuna (T37)
     // 9-nov-2026: H1, párrafo de entrada y preguntas nuevas en los 8 (y Huechuraba nace ese día).
     // Si un hub cambia solo, se agrega su ruta como clave propia y fechaHub la prefiere.
-    hubs: '2026-11-09',
+    // 17-dic-2026: los hubs suman 4 especialidades (respiratoria infantil, pediátrica, piso pélvico, dermatofuncional)
+    hubs: '2026-12-17',
     // 24-nov-2026: entra Chicureo y Lo Barnechea pasa a $40.000 por sesión en cualquier plan
     '/kinesiologo-a-domicilio-chicureo': '2026-11-24',
     '/kinesiologo-a-domicilio-lo-barnechea': '2026-11-24',
@@ -80,6 +86,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
         '/servicios/neurologica',
         '/servicios/traumatologica',
         '/servicios/postquirurgica',
+        '/servicios/respiratoria-infantil',
+        '/servicios/pediatrica',
+        '/servicios/piso-pelvico',
+        '/servicios/dermatofuncional',
     ]
 
     const estaticas = rutasBase.map((ruta) => ({

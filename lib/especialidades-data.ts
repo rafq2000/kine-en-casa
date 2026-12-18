@@ -113,6 +113,7 @@ export const especialidades: Especialidad[] = [
             "Tendinopatías de hombro",
             "Fracturas en recuperación",
             "Epicondilitis y tendinitis",
+            "Artritis y patología reumatológica",
         ],
         servicioUrl: "/servicios/traumatologica",
         articulos: [
@@ -124,6 +125,76 @@ export const especialidades: Especialidad[] = [
             { titulo: "Túnel Carpiano: Qué Puede Hacer la Kinesiología Antes del Pabellón", url: "/blog/tunel-carpiano-alivio" },
             { titulo: "Fascitis Plantar: el Dolor del Primer Paso de la Mañana", url: "/blog/fascitis-plantar-solucion" },
             { titulo: "Codo de Tenista (Epicondilitis): No Solo para Deportistas", url: "/blog/epicondilitis-codo-tenista" },
+        ],
+    },
+    {
+        slug: "kinesiologia-respiratoria-infantil",
+        nombre: "Kinesiología Respiratoria Infantil",
+        corto: "kinesiología respiratoria infantil",
+        intro:
+            "Lactantes y niños con secreciones que no logran eliminar solos: hacemos la KTR indicada por el pediatra en tu casa, sin exponer al niño a una sala de espera en pleno invierno, y enseñamos a los padres el aseo nasal y las señales de alarma.",
+        condiciones: [
+            "Bronquiolitis y virus respiratorio sincicial (VRS)",
+            "Síndrome bronquial obstructivo (SBO)",
+            "Neumonía infantil en recuperación",
+            "Atelectasias y secreciones persistentes",
+            "Aseo nasal en lactantes",
+        ],
+        servicioUrl: "/servicios/respiratoria-infantil",
+        articulos: [
+            { titulo: "Kinesiología Respiratoria Infantil a Domicilio: Guía para Padres", url: "/blog/kinesiologia-respiratoria-infantil-domicilio" },
+        ],
+    },
+    {
+        slug: "kinesiologia-pediatrica",
+        nombre: "Kinesiología Pediátrica y Estimulación Temprana",
+        corto: "kinesiología pediátrica",
+        intro:
+            "El desarrollo motor de un bebé tiene ventanas que conviene aprovechar. Con la indicación del pediatra, neurólogo infantil o fisiatra, trabajamos en la casa, en el suelo y con los juguetes del niño, y le enseñamos a la familia a estimularlo todos los días.",
+        condiciones: [
+            "Estimulación temprana y retraso del desarrollo motor",
+            "Hipotonía",
+            "Hipertonía y espasticidad",
+            "Síndrome de Down y otras condiciones congénitas",
+            "Tortícolis congénita y asimetrías",
+            "Seguimiento de prematuros",
+        ],
+        servicioUrl: "/servicios/pediatrica",
+        articulos: [],
+    },
+    {
+        slug: "kinesiologia-piso-pelvico",
+        nombre: "Kinesiología de Piso Pélvico",
+        corto: "kinesiología de piso pélvico",
+        intro:
+            "Embarazo, postparto, cesárea, escapes de orina: el piso pélvico se evalúa y se entrena como cualquier otro grupo muscular. Lo hacemos en la privacidad de tu casa, sin traslados con un recién nacido.",
+        condiciones: [
+            "Preparación del piso pélvico en el embarazo",
+            "Recuperación postparto",
+            "Manejo de cicatriz de cesárea",
+            "Diástasis abdominal",
+            "Incontinencia urinaria",
+        ],
+        servicioUrl: "/servicios/piso-pelvico",
+        articulos: [],
+    },
+    {
+        slug: "kinesiologia-dermatofuncional",
+        nombre: "Kinesiología Dermatofuncional",
+        corto: "kinesiología dermatofuncional",
+        intro:
+            "Después de una cirugía plástica, la recuperación también se trabaja: drenaje linfático manual, manejo de la cicatriz y de la fibrosis, siguiendo las indicaciones de tu cirujano. Lo mismo en el linfedema, con control desde la casa.",
+        condiciones: [
+            "Postoperatorio de abdominoplastia, liposucción y mini lipo",
+            "Postoperatorio de lifting, rinoplastia y otoplastia",
+            "Postoperatorio de mastopexia y aumento mamario",
+            "Drenaje linfático manual",
+            "Manejo de linfedema",
+            "Manejo de cicatrices y fibrosis",
+        ],
+        servicioUrl: "/servicios/dermatofuncional",
+        articulos: [
+            { titulo: "Drenaje Linfático Post Operatorio a Domicilio: Qué Esperar", url: "/blog/drenaje-linfatico-post-operatorio-domicilio" },
         ],
     },
 ]

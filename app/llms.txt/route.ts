@@ -100,7 +100,7 @@ ${servicios}
 ${paginasServicio}
 
 ## Cobertura (${COBERTURA_CORTA})
-La página de cada comuna incluye las 5 especialidades, con el detalle local y los centros de salud de referencia.
+La página de cada comuna incluye las ${especialidades.length} especialidades, con el detalle local y los centros de salud de referencia.
 Índice completo: ${SITIO}/cobertura
 
 ${bloqueComunas()}
